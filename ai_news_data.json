@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T20:20:15.430298+00:00",
+  "generated": "2026-12-05T06:07:41.994772+00:00",
   "articleCount": 123,
   "sourceResults": {
     "verge": {
@@ -8,7 +8,7 @@
     },
     "techcrunch": {
       "status": "ok",
-      "count": 12
+      "count": 11
     },
     "mit": {
       "status": "ok",
@@ -32,7 +32,7 @@
     },
     "bbc": {
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     "guardian": {
       "status": "ok",
@@ -52,11 +52,11 @@
     },
     "scmp": {
       "status": "ok",
-      "count": 24
+      "count": 22
     },
     "reuters": {
       "status": "ok",
-      "count": 20
+      "count": 22
     },
     "economictimes": {
       "status": "ok",
@@ -65,15 +65,63 @@
   },
   "articles": [
     {
-      "id": "JJjx7g/1kl5z",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T18:33:59+00:00",
+      "id": "0mMyHhyV3M68",
+      "title": "Anthropic investor calls for global AI regulations or risk extinction",
+      "summary": "Billionaire investor tells the BBC if governments do not act he expects \"human extinction in the next few years\".",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T06:01:17+00:00",
       "source": "BBC Technology",
       "key": "bbc",
       "cls": "src-bbc",
       "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "1EifMSttWicd",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "date": "2026-12-05T00:14:47+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "p0pRVLDb4bA+",
+      "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+      "summary": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "date": "2026-12-04T22:00:00+00:00",
+      "source": "ITmedia AI+",
+      "key": "itmedia",
+      "cls": "src-itmedia",
+      "flag": "🇯🇵",
+      "articleLang": "ja"
+    },
+    {
+      "id": "JJjx7g/1kl5z",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T21:14:42+00:00",
+      "source": "BBC Technology",
+      "key": "bbc",
+      "cls": "src-bbc",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "K11KnYJ19S49",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "date": "2026-12-04T21:02:42+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
       "articleLang": "en"
     },
     {
@@ -221,6 +269,18 @@
       "articleLang": "en"
     },
     {
+      "id": "LfXwuGdF8qE2",
+      "title": "Artificial intelligence – All Content on this topic – Page 1 of 40 - DW.com",
+      "summary": "Artificial intelligence – All Content on this topic – Page 1 of 40&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vVHkyUTZQNlo5akV0MmF5am45aGlqZTFsb1RVcFdBeUVOREZ1LWVEQXJMOGlXcXhySFZJOW1KUzRLSTVvQk9pdGRVV2l5bVcxZ0p6VTVNdkltZlRMNjltakIwU2h3ZGtjZG1qTkUzQUQ?oc=5",
+      "date": "2026-12-04T13:01:04+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
+      "articleLang": "en"
+    },
+    {
       "id": "bL4wyc+ArwHs",
       "title": "The biggest obstacle to runaway AI is paying for compute",
       "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
@@ -247,7 +307,7 @@
     {
       "id": "nCrHXz3dDyh7",
       "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPOBusiness live – latest updatesOpenAI is missing its internal revenue targets, putting further p",
+      "summary": "ChatGPT maker, which has struggled to increase sales since September, under pressure before potential IPOOpenAI is missing its internal revenue targets, putting further pressure on the ChatGPT maker b",
       "link": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
       "date": "2026-12-04T12:01:26+00:00",
       "source": "The Guardian AI",
@@ -326,18 +386,6 @@
       "key": "mit",
       "cls": "src-mit",
       "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "pdOtUNb47TM4",
-      "title": "Bitcoin dips 13%, cryptocurrency shares tumble after AI giants' encryption warning - DW.com",
-      "summary": "Bitcoin dips 13%, cryptocurrency shares tumble after AI giants' encryption warning&nbsp;&nbsp;DW.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhlWGJWLW0xek1vR2txVTF4ang2aFVnRDgwaXg3MExMZWNmWnJ1OTQ5TTI1RzVsYTdQVFpBSHpWbUdVLXFQUmZETGlkRDZtX1hQWkhza3Nad1NPSVhublhiaGNhTXRNQ2RqZXRycVNUUkwwVHVsb0s5VFh3dk55cEFaSnBMeDl6aFFPRmJOSWFJaldSMkVCLXlhNTfSAZwBQVVfeXFMTmlLNmN6MWVnYnlsbVJ6TzlRT09vdXkxUDA3RlBSSG96Z2YyemhxYUhmRjV0Y2FhbVAwTHdaTlM4d2hSQTRPS0hEalZGNThNckVELWx2YzJsekh6NzNDWHBWX2pVZXBTNi1lenJHTGs2Wms3X1VXdm5KMDRqa3pFYXYxU2hVQTlEZEl6SnhpYmZYVkFqU1F1ekpNTFFS?oc=5",
-      "date": "2026-12-04T06:50:03+00:00",
-      "source": "DW Tech",
-      "key": "dw",
-      "cls": "src-dw",
-      "flag": "🇩🇪",
       "articleLang": "en"
     },
     {
@@ -458,18 +506,6 @@
       "key": "techcrunch",
       "cls": "src-techcrunch",
       "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "qpj2yq8urCrz",
-      "title": "Open Questions | ‘Most exciting and most dangerous of times’: Shing-Tung Yau on AI in maths - South China Morning Post",
-      "summary": "Open Questions | ‘Most exciting and most dangerous of times’: Shing-Tung Yau on AI in maths&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOanZuMGhsQTFhd0I0bmVKR0lyNXVMRlAxX2JqSkxGdlF5bzZtT3hoc3l1ZmM0ZVZoLUc2dTNIZGxPYnpXXzdJWjFWMmtPRlFhRlFJNlo4ZjF1VEtBUXQ5bTZaYUQzeFR5Y0RMY3QxYnZwOEs3MGhlbEJNa0JCMVdkT0F6MVYtWTdIMmFfVlB5NUJNbWZCaTF6QmNQM0F4YzRKUVZj0gGjAUFVX3lxTE5NUjlLSE13TUtLYUxzd3Y1ek9uWmNFVmdJajdvUW0yQXJYaE5TTEcxejEtVlNZWjlTOEtfRWxoSy1XekpCbDRYWkpCd3BmQ0tEQTQ1MnJ4UnV0VVBlMjBZNUhpbHBPZDVjWU5QVjhLZmJUc2RZSzREQzd4OEFsY0h5RlcwcXlmeUlwSzlZZjZWTXlZdFkwa1Vqa0JvQm9FY0YxeUU?oc=5",
-      "date": "2026-12-03T22:00:13+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -797,6 +833,18 @@
       "articleLang": "en"
     },
     {
+      "id": "pdOtUNb47TM4",
+      "title": "Bitcoin dips 13%, cryptocurrency shares tumble after AI giants' encryption warning - DW.com",
+      "summary": "Bitcoin dips 13%, cryptocurrency shares tumble after AI giants' encryption warning&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVUhlWGJWLW0xek1vR2txVTF4ang2aFVnRDgwaXg3MExMZWNmWnJ1OTQ5TTI1RzVsYTdQVFpBSHpWbUdVLXFQUmZETGlkRDZtX1hQWkhza3Nad1NPSVhublhiaGNhTXRNQ2RqZXRycVNUUkwwVHVsb0s5VFh3dk55cEFaSnBMeDl6aFFPRmJOSWFJaldSMkVCLXlhNTfSAZwBQVVfeXFMTmlLNmN6MWVnYnlsbVJ6TzlRT09vdXkxUDA3RlBSSG96Z2YyemhxYUhmRjV0Y2FhbVAwTHdaTlM4d2hSQTRPS0hEalZGNThNckVELWx2YzJsekh6NzNDWHBWX2pVZXBTNi1lenJHTGs2Wms3X1VXdm5KMDRqa3pFYXYxU2hVQTlEZEl6SnhpYmZYVkFqU1F1ekpNTFFS?oc=5",
+      "date": "2026-12-03T13:46:51+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
+      "articleLang": "en"
+    },
+    {
       "id": "H3Qrl4ZOlxKM",
       "title": "'Don't panic': Cryptography experts urge action, not alarm, over AI warnings - Reuters",
       "summary": "'Don't panic': Cryptography experts urge action, not alarm, over AI warnings&nbsp;&nbsp;Reuters",
@@ -917,16 +965,16 @@
       "articleLang": "en"
     },
     {
-      "id": "v8TQpQhjzIgQ",
-      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
-      "summary": "OpenAIは、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供を継続する新契約を締結したと発表した。8月に示した提供終了方針を撤回し、最上位モデル「Astra」を含む「GPT-6」ファミリーも提供する。新契約では、モデルや出力の利用に関する保護策を強化した。",
-      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-      "date": "2026-12-03T04:06:27+00:00",
-      "source": "ITmedia AI+",
-      "key": "itmedia",
-      "cls": "src-itmedia",
-      "flag": "🇯🇵",
-      "articleLang": "ja"
+      "id": "jSX9+jA2y7YF",
+      "title": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs - South China Morning Post",
+      "summary": "China’s memory giant CXMT bets on domestic AI chip design as US tightens curbs&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3ludTN5dHVSeHpOTHVGVXF2V0hBVVJsMEhFcHgzT25aSW92UE9QSng4QVBLVHd2UE1ZNEhnVjVadVAtcXNUekVobEIzSHJEbms0WllSanBldm9MYVBHb3pESUJ6M21hZl80bkJZS0VUZGNBdWRGajUwcGREU1ZUcWdPa3BxbjlKSTFxRHctaG1MbHRVOUJJVVpGY1ZoRWhvalc1dDRYTGxMR0NXclNDc2RpUHBXRzYtVHlLbkRKY9IBvwFBVV95cUxNOHVmczRDN2p6WDZkQUtSMDdnLTBTVmNxd0hkY0ROSFhGbDlpUXhDUGtJSUZEUTN0WDA5TXdoaFpKSzdUeEI4MGM5c1lKNjNWeEpSTExqeWJmbUpmWEczNjdQR0NGMTl0bmpEN2RreVBiRkJ6ekJpYzFCOXo3VlMxTzc0X2pNMTNjLUlfOXdpQ1VDM0h4SmJzWF9QalhpY2JwVzdWWGY3TEQySjBpUG1fOFBzMUpONkJfU3dNTi1Ybw?oc=5",
+      "date": "2026-12-03T04:48:06+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
+      "articleLang": "en"
     },
     {
       "id": "rcAMeC62tD7l",
@@ -950,6 +998,18 @@
       "key": "techcrunch",
       "cls": "src-techcrunch",
       "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "Nwd8Fb9nIG3H",
+      "title": "‘Development is paramount’: Chinese AI experts reject US calls to slow research - South China Morning Post",
+      "summary": "‘Development is paramount’: Chinese AI experts reject US calls to slow research&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU1JnckR4UkdqVTZCNVpOWGZLTXFIb0RNYVhfSGZfRmV1dXF1alVWSXpPVmNjUWJpLUxWaHVQRXVOVzloYVhtR3dlbHFpUGgxRjZkYVBZMHVicG95MzdPc2g0OU1iZUVtMFpFMVVBNjFzRGtDX0ZDcHl3UkNZYk0yd0NpOEFQTkxCTnhrVms0VC16Ni1zTERGTjdnTFZKTUpCOEtUNXpvNUVWZFIxbktKbXpid3hUY3QzSEtSbmpmRFRLMUFs0gHEAUFVX3lxTE40OFRmVmtQSU80X3lRcHRUZVYxV01SNjlGQkFNZ3lRQlVZX3RNVVpBam5WVFpKNmlEZ0E5bEdqamhmdFJPdEc1UjM3a3czQlJQeThkMkpQRGgyZlRDclF5MTZIdllXWWNyYTY3WlpFRExEVEFxMXlBdk9fel9JTktTMmlKdUZSVWlpak5RcGpRU2dJUU1fczBHZjVRWTE2TG1CM2lRVU1ybWYwMGFiU3BtTUF4QlF1QTFrbWZWWURrUlRleng?oc=5",
+      "date": "2026-12-03T01:30:15+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -989,9 +1049,9 @@
       "articleLang": "en"
     },
     {
-      "id": "6YM1gSc8I6dF",
-      "title": "Truth or Fake - Ukraine war: Viral ‘Flying Sword’ bladed drones are AI fakes - France 24",
-      "summary": "Truth or Fake - Ukraine war: Viral ‘Flying Sword’ bladed drones are AI fakes&nbsp;&nbsp;France 24",
+      "id": "hz9jJRoqiqGc",
+      "title": "Truth or Fake - Ukraine war: Viral 'Flying Sword' bladed drones are AI fakes - France 24",
+      "summary": "Truth or Fake - Ukraine war: Viral 'Flying Sword' bladed drones are AI fakes&nbsp;&nbsp;France 24",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdlA1M3ZLMkJiNGRhbzFBV2k2ZWZ2ZTY4Sk9VWmV2YjNjeG9ZdHdlZmUtQzB6clAtMF9wY0xZZTdidFczSW1LTWZxYVZBMHdFejgzSGh5YW90dnZjWlMzcmtIZnp2djR4Tm5DRmdMcXMyRjBJb3hxN3ZsVDd6anlscno2Q3VuQmlrbm11WjFjbFN4cGhXWkpsM2xPTC14aVBNaXA1YlhGcFZ3UnVQWDZSR1lyWGJJcWNv?oc=5",
       "date": "2026-12-02T21:53:12+00:00",
       "source": "France24 Tech",
@@ -1085,6 +1145,18 @@
       "articleLang": "en"
     },
     {
+      "id": "NN/93NsKEY9H",
+      "title": "Scary pace of AI needs more intelligent oversight, less self-policing, says Kraft Heinz CEO - Reuters",
+      "summary": "Scary pace of AI needs more intelligent oversight, less self-policing, says Kraft Heinz CEO&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZFdGYnhWM2JrZ2twM1hYZmhPN1F1M0EycFV5RWx6X0d4Q0tZWlczRENNTFg0SWh0b195Ny1ab2M0Nzg1UmFnTDJ3QVNVNHJ6X1FnN3hjTGg5YnhmdlBvREZhMXZ1SzUzem5IRVBUcE5YMUVyOWhFbjdveEtPeDJTeU5RVV9GaGJDTURhdVIzOWFPOTE3LXloTUMzSjJxZWptSzN1Z09ja3pPQTNCZUtiN0d0Mm9ZNTVHNm9Yc3BVQzhTbzA0RjZMNg?oc=5",
+      "date": "2026-12-02T17:57:51+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
       "id": "qAwcrACQCMPQ",
       "title": "AI companies will likely come under EU financial supervision, regulators say - Reuters",
       "summary": "AI companies will likely come under EU financial supervision, regulators say&nbsp;&nbsp;Reuters",
@@ -1109,18 +1181,6 @@
       "articleLang": "en"
     },
     {
-      "id": "nBuWfSeaI3Cd",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "date": "2026-12-02T17:02:00+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
       "id": "stnESXa5YQgR",
       "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
       "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
@@ -1133,27 +1193,15 @@
       "articleLang": "en"
     },
     {
-      "id": "AjLC/wzBFrb0",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "date": "2026-12-02T16:00:00+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "cu7sVOUjDNfx",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "date": "2026-12-02T14:35:00+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
+      "id": "CBGaLvMxhoTY",
+      "title": "US-EU China talks revived, AI maths disruption: 7 global relations reads - South China Morning Post",
+      "summary": "US-EU China talks revived, AI maths disruption: 7 global relations reads&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdnJobzNCMWhYRnlzc1licTJMQV90dnJkZUJQMHFacE1kaV8xVzgzZVFneGhsMnJNXzJsMU1oMEZDcDRWdUdRQ2hSeXZkV3MwdWtfZi1vRzU1dXh3dFVLMkQySFBRT2tSTklrdVdwRFo2SGtHall5ZXZxV3k3OW9QUW5vMUdtSHV2SFFuS1RyY3hibmdNR1A0YWJoX0VOYlFlVFBtM3ZQLVVHTG5GTEljM3Eya2ExZEY3YzZGMDZpemlrdGNlNGdF0gHHAUFVX3lxTE1HZG51OHh1b2UxQzM3MkJ0ZThYV0NIYS1NVW9wM0pqZy1tMVJKd3picVhoWkgzaVRUZmRpSTItMmUxTGl0N2tzQk9uc0xhdFhhdGV3b0N0cXZBcHZuWFBUeVV1TGRtY2thMXVWd29CWUl5Ni00bHdXblFYMFpuTW5PTHlDM01fWlh6V2xGcVhKa0w1OVljV1Axb2pRM2J5ZzBnQXpETnFZaVdvVDhnc005cnYxb3hGbFhHaWIzZkZOU09iWWIyYUE?oc=5",
+      "date": "2026-12-02T14:00:16+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -1169,9 +1217,9 @@
       "articleLang": "en"
     },
     {
-      "id": "XwK10JrPgUfE",
-      "title": "Korean police visit man's home after bomb threats made on Claude prompt FBI alert - The Korea Herald",
-      "summary": "Korean police visit man's home after bomb threats made on Claude prompt FBI alert&nbsp;&nbsp;The Korea Herald",
+      "id": "G7VOzzumytPL",
+      "title": "Korean police search man's home after FBI alert over bomb threats in Claude chat - The Korea Herald",
+      "summary": "Korean police search man's home after FBI alert over bomb threats in Claude chat&nbsp;&nbsp;The Korea Herald",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2TE1VU0REb1BXUWJ0UHZIMjZqSldlQnNzRTNyTWpVNmdmeWVRV2pHUklDM3JwM19Dd1ByRXJTNnFBaHF3V1ROaFB0eVRGeXdOMWVneFF0VQ?oc=5",
       "date": "2026-12-02T11:00:05+00:00",
       "source": "Korea Herald Tech",
@@ -1233,7 +1281,7 @@
       "title": "South Korea to introduce public AI service on December 15, minister says - Reuters",
       "summary": "South Korea to introduce public AI service on December 15, minister says&nbsp;&nbsp;Reuters",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRzlGVW5uVGxsTDB5ZzlMaFpSOWFGRElXOXRYSmxGZTYzb3lfQ2owS2t1OG4wR0ZnZDVwTHprc3gzUlZkQVVIaFhtT2FTSF9MVWg1TDBUN0xLcFRKQVl5dzFYRUZpU0p3V2RhcUV0WTdQNm1XWkRyTWxSd2FIOFBDNlN4UDJQTVZKb0hxZHVHd1YwOHRIcVpfalNfWGRPU3BfdVhQdDV5VkxaNERpV1h4anlFajJDLUt5Sl8zTg?oc=5",
-      "date": "2026-12-02T02:49:37+00:00",
+      "date": "2026-12-02T02:24:00+00:00",
       "source": "Reuters",
       "key": "reuters",
       "cls": "src-reuters",
@@ -1301,6 +1349,18 @@
       "articleLang": "en"
     },
     {
+      "id": "9QuSepMfLLfV",
+      "title": "UK says AI trial found more than 1,300 security flaws in government systems - Reuters",
+      "summary": "UK says AI trial found more than 1,300 security flaws in government systems&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORTA0RmZHZUl1dF9JOExLQWtVdnhxNWltU0xwa29pRG9zMzlmZTN2UzduQU1wOWJiZlcyRFhlTlRydkdVT1FWNk9Vd05nQ01sN2szSjdnSDMwNmF2Y2JKVjZiZXBWRmxaUlU2YUlvRGI5eHR1Unl3TWllcnAxSk9rM3BxeVA0Q05fMzNvc3UzZkJEU1JoRkk1Nnc3RFg1R0ZwUGwzMjlSTndXdFpEUUJ4ZHlXSnpnUGwtVlhzOTk4dU5Cdw?oc=5",
+      "date": "2026-12-01T18:41:15+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
       "id": "IH2mDLYlQEd2",
       "title": "'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness - DW.com",
       "summary": "'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness&nbsp;&nbsp;DW.com",
@@ -1337,18 +1397,6 @@
       "articleLang": "en"
     },
     {
-      "id": "IC5rdoMvoQg3",
-      "title": "Anthropic's models uncover potential cybersecurity weakness - DW.com",
-      "summary": "Anthropic's models uncover potential cybersecurity weakness&nbsp;&nbsp;DW.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3J4a1dNTnBoR0FmN2w0ZjllN2xGclJYVFF2cTc3LUM5TTZrMm1wYUFYUmxsdjlHdlctYTJQRjg4U1hDSDlOS0ZLRmZHU3E1Z0VrZFBwOTgwWHBuSHBXQ1prbzZNYlJTX2xfWU9RaDRaZXBKUnBVRUxsQkV0OWV2OEx6cElQeVNYWk5HVGc3dElZYTc3VFHSAZYBQVVfeXFMTmRHdUFXZWZHemNtNW5PcUVHdVIxOEUtWFRmSDNMUWR6aERoN3hxN2Fma2tiTVBZREwxNHlRRURFWnMtcnp2SnRyaVpNV29DTWZIMTlNMWs5RWZpN1lfUUtiRXhPS2RjQ1RnS3J1dElKMk5YSjVXYlBPZDlHREFKcTBfZ1NYUU0yaktfYTBicFh2TjU5cVpB?oc=5",
-      "date": "2026-12-01T11:36:20+00:00",
-      "source": "DW Tech",
-      "key": "dw",
-      "cls": "src-dw",
-      "flag": "🇩🇪",
-      "articleLang": "en"
-    },
-    {
       "id": "Vrqgm2i1Q/WK",
       "title": "ByteDance’s CapCut AI video tool wins place as ChatGPT plug-in - South China Morning Post",
       "summary": "ByteDance’s CapCut AI video tool wins place as ChatGPT plug-in&nbsp;&nbsp;South China Morning Post",
@@ -1358,6 +1406,18 @@
       "key": "scmp",
       "cls": "src-scmp",
       "flag": "🇨🇳",
+      "articleLang": "en"
+    },
+    {
+      "id": "IC5rdoMvoQg3",
+      "title": "Anthropic's models uncover potential cybersecurity weakness - DW.com",
+      "summary": "Anthropic's models uncover potential cybersecurity weakness&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3J4a1dNTnBoR0FmN2w0ZjllN2xGclJYVFF2cTc3LUM5TTZrMm1wYUFYUmxsdjlHdlctYTJQRjg4U1hDSDlOS0ZLRmZHU3E1Z0VrZFBwOTgwWHBuSHBXQ1prbzZNYlJTX2xfWU9RaDRaZXBKUnBVRUxsQkV0OWV2OEx6cElQeVNYWk5HVGc3dElZYTc3VFHSAZYBQVVfeXFMTmRHdUFXZWZHemNtNW5PcUVHdVIxOEUtWFRmSDNMUWR6aERoN3hxN2Fma2tiTVBZREwxNHlRRURFWnMtcnp2SnRyaVpNV29DTWZIMTlNMWs5RWZpN1lfUUtiRXhPS2RjQ1RnS3J1dElKMk5YSjVXYlBPZDlHREFKcTBfZ1NYUU0yaktfYTBicFh2TjU5cVpB?oc=5",
+      "date": "2026-12-01T04:17:18+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
       "articleLang": "en"
     },
     {
@@ -1433,30 +1493,6 @@
       "articleLang": "en"
     },
     {
-      "id": "DHdFH8ycfhCw",
-      "title": "Baidu weighs first cash dividend as China’s tech giants face AI returns pressure - South China Morning Post",
-      "summary": "Baidu weighs first cash dividend as China’s tech giants face AI returns pressure&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNekhSM1FPRXktd25EUG1Qd3h2b0M1dzVETXZRajNnLUNzaV81Nk1VZXlmOGZHN3NzSlN4cVRTSVFwcGo2OHVteFJ4LUs5NHc3Si15dXNiZ3hIVjhBOXF4RlVkUndGOUYtUFZuVEJOMWJsbjV3R1Q2Mm1vM0xWUDVNRVdIcjJpNU5BN0trcHpZNDRKRmRubnIzM19YQXRuVUV2aUNUTzhwUVlJYjR0RTJTbVdzN2lLSm5MWXfSAboBQVVfeXFMTkFWb0t0WFFPZUFGZFNweUFFZmRXR3R4NmlGWlVtQkZrQUpyNGdoWmFPcVlBMkdSUkh2aENGV0dhVGd1U2ptTHlQRHNoWURkQWJzcDNES0NRcjUwNWY0LWpMQWFyaVJrRGFQcHNWNTFKUDZac1FmOTNMN21yT3N4VTRCTHlfWUsxakpERHZpaUVNZ0pSRUtuaksyekJ1RDhvbGpzR2lDbXBYTlh4STdTaXBva2JKZVVud29n?oc=5",
-      "date": "2026-11-30T06:30:29+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
-      "id": "BNasy6+laz7L",
-      "title": "Opinion | Hong Kong must tackle data breaches if it wants to be an AI centre - South China Morning Post",
-      "summary": "Opinion | Hong Kong must tackle data breaches if it wants to be an AI centre&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeG1vNUtDOTlzeUxEOU9pYWcxTC1LN0s2bXJ1UmJTTEEzTWJHODhEd0g3M0NCd3o1Z2tKZ3hrMjNIYVlfX29uM1BIUW5rbjJZaGF3bGJmZDB2Q3ZicEpCYTVTTVYwM2pORms3a1RNZm5jTnp0NXRDdnV4Q1c2a1BjYzBkbTZ5YWFzNm5VeEsxUDh2a1IzQlZTU0VUYzBIdWFxNEl5STRBclhZRXR5SUtZb3FBTDlCc0w1VkZpbHV3SjHSAcABQVVfeXFMUG9HemotZ2R5R3lFTVFJTV9kMGRSRExCVlBuVTh1MHpYZ2FzVVdOaXgwWnQ0VVgwb0JkS2xsQno2aFdWVWUzVE9KUlZkVU53UmFTX25ORzhHa0llTV9JTDZIQVJvZmIycFJRd1NuLXlBNWVrWjZkazYyWTgtcTdBWEV3eks2ZlNTMXJoZnowTTlZTXJ0MHRySENWTmFKODZuOFZOODdfSVE2QWUtVFBNTnk1WmVQbU53N3BRdjhjNklB?oc=5",
-      "date": "2026-11-30T01:30:08+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
       "id": "OWkCwXpO6Bx8",
       "title": "Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap - South China Morning Post",
       "summary": "Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap&nbsp;&nbsp;South China Morning Post",
@@ -1481,27 +1517,15 @@
       "articleLang": "en"
     },
     {
-      "id": "cpFGGpHG2TQ/",
-      "title": "Opinion | Why tech giants should respond to Cop31 call for greener AI - South China Morning Post",
-      "summary": "Opinion | Why tech giants should respond to Cop31 call for greener AI&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzVpZThaX1UyVzVmcWItN1FUdzljbEJaZ1lua0tadS1DS05IeHh0U3d6YWNmbDZGYmZlcTZocUNvcUZoeEJSVlpmcXhzT183Wm1Sck1aakJaOW5mM3VKVG1ab3F6VHcyMktnNHI1WUU0WWdmaHBfMUM5MDRaZmVHa05ISXNWNy16R0wxQ1MxSV9Na011WGxNa2FiX0EtSjBnV1NOR2RKU3R1QXZMVGdCcdIBsAFBVV95cUxQZjRZcVdFdkpxVXJoZ2tkNDhLOGVsNFZnRnFleUFmR21scGhRMlFXTGpUXy0tYk8yeDhadFNnbWQ0WWhiQ0Y5UmFCMDlPMUpoU0V6OEt1SW02M1VpOTl5TVV5dlNWcHE5MXhSUmlSaHpwNlphUmY1NHVKNzNPY0lZMl90Z3pEcWE3Tk5Ua25xbFdoWmxfOEZOMHpYNDhIbHFhcEpfR2VmMzJPdjBBX0xsUA?oc=5",
-      "date": "2026-11-29T08:30:09+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
-      "id": "ku/8t8jyTaqI",
-      "title": "AI-generated lawsuits flood German courts - DW.com",
-      "summary": "AI-generated lawsuits flood German courts&nbsp;&nbsp;DW.com",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sakE4T1QzLUhic2pIZHdrMWNxM0ctTnEtQTVaejFPWVU5MTZOc0Q3akhwbERQcUc3TDNoRTlrdy1FQW5GOGk0SUtrN055NDlFWnRnbXRiNWxoNEJTOU1VQS1xLUZUSjduREY5dFpKRTEyWHhpa2theGJsQXNWS03SAX9BVV95cUxPLVNHeEpuMjJ5MUZ5UW9oOEJxN0dCb0ZiRUVDeVk2UmpxWVRkQzBjOC04RHJzek1XMk9sMmRUbnBpSWZJd0d5NzB2T0dGaDBOdlNHN2VTdWpsTTlCMlJtcG1pWDFVdm9LczhleG9XVWJkQTJCMjFJS3dOeHk4cjdJ?oc=5",
-      "date": "2026-11-28T14:14:59+00:00",
-      "source": "DW Tech",
-      "key": "dw",
-      "cls": "src-dw",
-      "flag": "🇩🇪",
+      "id": "dEpbtdqfKVZk",
+      "title": "GS lays first stone of Asia's biggest AI data center campus - The Korea Herald",
+      "summary": "GS lays first stone of Asia's biggest AI data center campus&nbsp;&nbsp;The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oN0JaWWpmNnZkSVkwOWJEd2xQZEpaNkVUelYtLVpGNVBzR3VIRFBSc2t3SVpld3ltNGtQemdZVUFpSVgxZ1ZOU3R6NFhfY0hnS3ZYMXhtUQ?oc=5",
+      "date": "2026-11-29T06:03:16+00:00",
+      "source": "Korea Herald Tech",
+      "key": "koreaherald",
+      "cls": "src-koreaherald",
+      "flag": "🇰🇷",
       "articleLang": "en"
     },
     {
@@ -1514,30 +1538,6 @@
       "key": "dw",
       "cls": "src-dw",
       "flag": "🇩🇪",
-      "articleLang": "en"
-    },
-    {
-      "id": "o2U51J5Oj+gS",
-      "title": "Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon - The Korea Herald",
-      "summary": "Lee vows all-out efforts to lead AI race at data center groundbreaking in Gangwon&nbsp;&nbsp;The Korea Herald",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1qSWpwWmJHcHFLcGRpVmMzcVpCSXNzdnJXVzVsc2lucEJhYlk3R00yNXhBazJsR0JLaldNMk5lcWlYTGU1a29YaDlNQjM5dk4tcWFzNG9QYw?oc=5",
-      "date": "2026-11-28T05:06:25+00:00",
-      "source": "Korea Herald Tech",
-      "key": "koreaherald",
-      "cls": "src-koreaherald",
-      "flag": "🇰🇷",
-      "articleLang": "en"
-    },
-    {
-      "id": "xsN+/vEdZTnR",
-      "title": "DeepSeek is China’s latest developer to worry about losing control of AI - South China Morning Post",
-      "summary": "DeepSeek is China’s latest developer to worry about losing control of AI&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3MyLUlMOU1UNWl5YUNQcjFtdlR3SkFHX2VrT2Q4Sko1MTVUZUtjMFhOQVk4RjNRS3U0NFZ4aDZBNjNPZFVjUW9SbEdzazl4SDR1Y0xHNllRdmdJVGlTdkl1LVFma1dzRmFJdVJFTzNsVHZmVWpxbzNKdlNZNDMyM3NQNWR5Z0pOb2xIeUpESnNSZFp0SW1zYUpPc2x0RnA1cG1DVURwY9IBpwFBVV95cUxNbVpnQmMzaHJ2RFhTV2VWTUZITlB4TGhLN2NfcGNnSzFSTk0ycjZGYnpWaDljOVU4b0xoOGZBMXRmZGNyWU13TC1tRmxmZTJvVUd5dVBiczFBam42UXJKaHh5V2EyRUliUEZkTGN1enpmeDRPNHNHTWY4ZHk0eVphSlk2eEtqX3B0Qk9xSE1kdFZHdk5lWnVqYUtrVGNNSkZoUHk5eVdyMA?oc=5",
-      "date": "2026-11-28T02:00:11+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
       "articleLang": "en"
     }
   ]
