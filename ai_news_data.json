@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-05T19:53:36.066586+00:00",
-  "articleCount": 128,
+  "generated": "2026-12-06T05:55:02.530747+00:00",
+  "articleCount": 129,
   "sourceResults": {
     "verge": {
       "status": "ok",
-      "count": 9
+      "count": 8
     },
     "techcrunch": {
       "status": "ok",
@@ -28,7 +28,7 @@
     },
     "itmedia": {
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     "bbc": {
       "status": "ok",
@@ -40,11 +40,11 @@
     },
     "france24": {
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     "dw": {
       "status": "ok",
-      "count": 7
+      "count": 8
     },
     "koreaherald": {
       "status": "ok",
@@ -56,7 +56,7 @@
     },
     "reuters": {
       "status": "ok",
-      "count": 24
+      "count": 25
     },
     "economictimes": {
       "status": "ok",
@@ -64,6 +64,42 @@
     }
   },
   "articles": [
+    {
+      "id": "tPzWxv/xg1cH",
+      "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+      "date": "2026-12-06T01:22:17+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
+      "id": "U2V+ofgDd6n7",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T20:56:26+00:00",
+      "source": "BBC Technology",
+      "key": "bbc",
+      "cls": "src-bbc",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "TeL9jkMN3TS7",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "date": "2026-12-05T20:22:40+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
     {
       "id": "oOSU0SpevN5B",
       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
@@ -74,6 +110,18 @@
       "key": "verge",
       "cls": "src-verge",
       "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "330myL2GJ6qF",
+      "title": "UK spy chief warns AI is being used to accelerate conflict with 'potentially catastrophic risks' - DW.com",
+      "summary": "UK spy chief warns AI is being used to accelerate conflict with 'potentially catastrophic risks'&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTdLWTlqdzZfam5uVlRLVVJuWGFFQ0ZXcTZqdnBvNnNtTnhQQmlFZzY2RWZ4WmRXQ2RzTlJOdkJyMWNBSUhodF9od0RwckdMUnA2VnprTk8tQkZqREpWY2R0RW1oT3BhNmdILVRHbXExVGVfbi1DYU0tVi1YRjU2d0ptVDlqWEXSAYcBQVVfeXFMT1cxWXp4STJwZFkxb3lqRHVINGlKdXBRSHpzcG1zOTdMRFlDRUNaUTkzdG1Tc0syTXRObl9fZ3BCNlNTejZPYzRQNHpKQ3EzajJSZEZ1ZWV5TkNlNDJoanFsSzY1ZFNLa3FRbDNQcXpVZ0RGc1k2VFlIbmg3OWR6S1ZwemswejJv?oc=5",
+      "date": "2026-12-05T19:47:15+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
       "articleLang": "en"
     },
     {
@@ -101,18 +149,6 @@
       "articleLang": "en"
     },
     {
-      "id": "5PEfI9icHcp6",
-      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
-      "summary": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-      "date": "2026-12-05T17:53:31+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
       "id": "y/IqPwFQKHZ+",
       "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
       "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentresA rave in London or a packed-out working men’s club in Manchester may seem like an unusual s",
@@ -129,7 +165,7 @@
       "title": "Artificial intelligence – All Content on this topic – Page 1 of 40 - DW.com",
       "summary": "Artificial intelligence – All Content on this topic – Page 1 of 40&nbsp;&nbsp;DW.com",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vVHkyUTZQNlo5akV0MmF5am45aGlqZTFsb1RVcFdBeUVOREZ1LWVEQXJMOGlXcXhySFZJOW1KUzRLSTVvQk9pdGRVV2l5bVcxZ0p6VTVNdkltZlRMNjltakIwU2h3ZGtjZG1qTkUzQUQ?oc=5",
-      "date": "2026-12-05T15:08:05+00:00",
+      "date": "2026-12-05T15:05:50+00:00",
       "source": "DW Tech",
       "key": "dw",
       "cls": "src-dw",
@@ -146,30 +182,6 @@
       "key": "verge",
       "cls": "src-verge",
       "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "330myL2GJ6qF",
-      "title": "UK spy chief warns AI is being used to accelerate conflict with 'potentially catastrophic risks' - DW.com",
-      "summary": "UK spy chief warns AI is being used to accelerate conflict with 'potentially catastrophic risks'&nbsp;&nbsp;DW.com",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTdLWTlqdzZfam5uVlRLVVJuWGFFQ0ZXcTZqdnBvNnNtTnhQQmlFZzY2RWZ4WmRXQ2RzTlJOdkJyMWNBSUhodF9od0RwckdMUnA2VnprTk8tQkZqREpWY2R0RW1oT3BhNmdILVRHbXExVGVfbi1DYU0tVi1YRjU2d0ptVDlqWEXSAYcBQVVfeXFMT1cxWXp4STJwZFkxb3lqRHVINGlKdXBRSHpzcG1zOTdMRFlDRUNaUTkzdG1Tc0syTXRObl9fZ3BCNlNTejZPYzRQNHpKQ3EzajJSZEZ1ZWV5TkNlNDJoanFsSzY1ZFNLa3FRbDNQcXpVZ0RGc1k2VFlIbmg3OWR6S1ZwemswejJv?oc=5",
-      "date": "2026-12-05T14:12:09+00:00",
-      "source": "DW Tech",
-      "key": "dw",
-      "cls": "src-dw",
-      "flag": "🇩🇪",
-      "articleLang": "en"
-    },
-    {
-      "id": "tPzWxv/xg1cH",
-      "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
-      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-      "date": "2026-12-05T14:03:48+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -209,6 +221,18 @@
       "articleLang": "en"
     },
     {
+      "id": "YWRv0un16G/I",
+      "title": "For young people, AI is making an already difficult job market more challenging. What can be done? - DW.com",
+      "summary": "For young people, AI is making an already difficult job market more challenging. What can be done?&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUU5UWJIUVlCdTlkelVhQVVvclBDQlNMSFViUVAxd2N5bGhhblJRcGZyVjdaZFBlTWM0UFI4bVZPWXVrbmNOZ3VjRkMtcUhsVlQtbGNXVEdZT29QM05maFlTRW9PTl9oaVcxT3p1MG9pTy1aQlg4b1kyMVN5Slh6SC03ZndSMm1VcVZwMnhfckgwdzhpdkF6UFUwejBpcEw30gGgAUFVX3lxTE1OM2NRclZKVUk0cFFScG5XbnRvN3ZGWjIwUTJ2bC1HUUctcXhiYkFWbXBwTlczV2labDlYNnpOOXFLQ2pzdEpRU2s0d0hvR1MwYUVVamFrN3VBbHdiSGhEd1RqdVc3dTFLMFdsTFdaZzJUdzVBeWRNcGpLOGZEWURUUHNiNklidkpxZ3hlOGNqeGJFQ0ZDR2tNYy1JZC1WU2k?oc=5",
+      "date": "2026-12-05T12:21:44+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
+      "articleLang": "en"
+    },
+    {
       "id": "+2I2hM8LMoR5",
       "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
       "summary": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago‘I often recommend this to my patients,” says&nbsp;Dr&nbsp;Emma, offering me a jar",
@@ -218,6 +242,18 @@
       "key": "guardian",
       "cls": "src-guardian",
       "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "Zq2clb3M+NM4",
+      "title": "Who’s real any more? How AI is transforming China’s entertainment content - South China Morning Post",
+      "summary": "Who’s real any more? How AI is transforming China’s entertainment content&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOVWlFLVFRdFUtYzZTSEd1NjN3R2hMQU9JTGV0ZTVkUnFPN2l4S2FaVFVkRE02YXJmclJKakFrTzdvRGxNel9XQVhCWmgzeV9qSjc1akVCRzIwR0Zqc0ptelpCZTRRTzR6cmVOWXZURjZwbjlaQWxmbXh6SWRzbnVGcUlLbG1oM1BYaUY4WXZvNUkzSk1LX1NxZTVJdkE3aDhHSE9wRDNqRWx2RTEwRGUySC1nRGRtN29DTWZDZ1d3ZzVLY1ZDd1V3ajB0QVFiSVIxTnFEMjhOczhmSWc3cXlfQXhn0gHiAUFVX3lxTE56QXhUT0xLSUM3eWFyTXYwVlY3Qk5EeG1hMlBmdTVuV0Y1c2trTGRUYXo3ZTIwcGYtMkh6UWFiLTRVaGFHeTc2dmstUFNZMFgzZUtpaURYUG4yVDdKRkRJNms4bFA2NXhnalZVRlE1XzdkQ0RkQ2ZZa3FBOUFrcGU5enRMM0p0OG5uMFVGYUJ6REJrQ3lfM3k5Q1VKWlNWdzFpbVd3ZkYwVWt1cHp6bjRNTEoybzFjdW9fcUZlOGFadm1UWGlFRXF4NVZlZWM1UHZPazFzZHA3cHpVbExLWXpoLVE?oc=5",
+      "date": "2026-12-05T11:15:06+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -242,6 +278,18 @@
       "key": "bbc",
       "cls": "src-bbc",
       "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "2zp6wFt+BznD",
+      "title": "Opinion | US and China tech sell-offs converge on a question: is AI profitable? - South China Morning Post",
+      "summary": "Opinion | US and China tech sell-offs converge on a question: is AI profitable?&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYk5ZSk9xX2lvMGNQeDZ0Qkc1b054S1BmbVZTNlN2cHpGc29qdV9UUWZ1UUxBdk9oQ0JSRElfcnE1QWVmd18xZzJPZlA4elNXclhGalJKTDBkaTNSTE03eEN3NGVxazRaNUNNZmJjdXVVb0VaV0VqXzVKTTJhSTN4NFo5RE1XbnBQYzVHN0oxWUdSblp5Uy1tNFoxamY4NVNDNm5HNEtRYllaLWQ3TkdYdU9sMNIBswFBVV95cUxPbzNwLXlZR0FJMXhqbjlGbFNicjdHZUdTb011ZWwza1FlQ25PVE1CSHNVNmZEbjhHMWxMOXc5bExjZEI3RjYzdFFmc01SRDVIOG1TV2lXXzE2a3VENkxoQzFiMTh6TEhXT3lxLXZHalh1NVI1R1l5TkZxVWo5RjJkbk5FSThNbnFLNDlwUHk2UXBGQ0N5c3hiMmRCWUxzMVdKUlZxd0hrS0NBUGZuV1ZZeDY4UQ?oc=5",
+      "date": "2026-12-05T08:30:09+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -326,6 +374,30 @@
       "key": "techcrunch",
       "cls": "src-techcrunch",
       "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "OOog1Y8r85SX",
+      "title": "Few clients report cost savings from law firms' AI use - Reuters",
+      "summary": "Few clients report cost savings from law firms' AI use&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXAtOFJ3UU1SSlFGcjE5Sl9iMEZXQThQaVN3ejR5X214RlJLZzRweHdKb0VER25aVE1JYnlIOThOVng4X1NfU3AxdlZFWHFURXhpX0pLWWM0a1hublBMUEllZ0ExRE1FZGJEam9TaVh5d05icUJ3aWRYR2tFLUtBNllERklkM1NJMjZmelRacWJ2SEJrcEMwUHFXTHoxU1JzQzJ6UUw2dw?oc=5",
+      "date": "2026-12-04T20:30:10+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
+      "id": "5PEfI9icHcp6",
+      "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports - Reuters",
+      "summary": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+      "date": "2026-12-04T20:11:00+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -609,7 +681,7 @@
       "title": "US administration officials met with signers of AI accord on Thursday - Reuters",
       "summary": "US administration officials met with signers of AI accord on Thursday&nbsp;&nbsp;Reuters",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlCZHBmU05kcnBVeU9TNXhCem93Si1feHRMN1FtN2JIRlVjbW1vTVROTzQ0MkVtVjhFMkl3S1Y5ZG1oX1RWZTN6aWR6bmZCNVFLbWNmODRzdHR4dXUybzUxR3YyYVRVSnFYZWFKQndEb2tiME1WQ1ZXTVZ1RV91LXNLbUNiM0FYZVpTQ09JWkZoMktQZHI3TDhHYkRxUW1BeHFsTFNDSmg?oc=5",
-      "date": "2026-12-04T03:05:15+00:00",
+      "date": "2026-12-04T03:05:00+00:00",
       "source": "Reuters",
       "key": "reuters",
       "cls": "src-reuters",
@@ -749,6 +821,18 @@
       "articleLang": "ja"
     },
     {
+      "id": "p7ulQBRpXqGj",
+      "title": "Why the race is on to protect encryption from AI and quantum computers - Reuters",
+      "summary": "Why the race is on to protect encryption from AI and quantum computers&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1hFYU5jLVZ4X2tKNlpvUEJQZ0pHMTYzTGYzSThoV3BXVDlqVUdTaTF1SVUxRDVSaXRjRTBkOHJoSTZXOGdJcElUeV9ONmhRWWdTSTN2YkxzSXpkWEpMMzVudW8xcFN6aWZ1N0NpdE02TG83cDJIRWNlcENmMENuTW5zWDZlLWoyQ2hQYi03bFVoaFlKdVExZ2U2cnNUVUduT3pocU81Zw?oc=5",
+      "date": "2026-12-03T21:44:11+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
       "id": "CkestWBAgI7P",
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleg",
@@ -809,18 +893,6 @@
       "articleLang": "en"
     },
     {
-      "id": "rVhnMphnR77x",
-      "title": "My AI shopping agent failed me on Black Friday",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promis",
-      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "date": "2026-12-03T17:42:52+00:00",
-      "source": "The Verge",
-      "key": "verge",
-      "cls": "src-verge",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
       "id": "fdmFVSY7DxeS",
       "title": "WEF report: AI to create 19 million jobs and displace 18 million by 2032 - DW.com",
       "summary": "WEF report: AI to create 19 million jobs and displace 18 million by 2032&nbsp;&nbsp;DW.com",
@@ -845,6 +917,18 @@
       "articleLang": "en"
     },
     {
+      "id": "5Ng70axc974Y",
+      "title": "EU ban on sexual deepfakes comes into effect after Grok scandal over AI nudes - France 24",
+      "summary": "EU ban on sexual deepfakes comes into effect after Grok scandal over AI nudes&nbsp;&nbsp;France 24",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHMtRU1fVTN6TTFJcDF5OWU5cUNSNHVselluYTRRUU1hRVJlQTRUTHBFQVFmU1JjWGhsSXYxVlRtaW5BLUg0RDV6YzJKd3F3SThVaHZDc0JVekluX0VMWS0wWUJlWW4tclVEak1yM0wtMVluVkNtSTNpZDJvdTZSZWs1dms0QzRDQXo1Y0xRSWVmYmYtTUQwZGVNM1NPQ2tMemRDeXdCcVVBZ1JGR1V3Q1NpZGJCN3IzVDI2ZW5n?oc=5",
+      "date": "2026-12-03T15:53:43+00:00",
+      "source": "France24 Tech",
+      "key": "france24",
+      "cls": "src-france24",
+      "flag": "🇫🇷",
+      "articleLang": "en"
+    },
+    {
       "id": "M5YHJGhZHiIO",
       "title": "China's DeepSeek sets limits on open-source models as global AI safety fears mount - Reuters",
       "summary": "China's DeepSeek sets limits on open-source models as global AI safety fears mount&nbsp;&nbsp;Reuters",
@@ -866,18 +950,6 @@
       "key": "techcrunch",
       "cls": "src-techcrunch",
       "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "xuGcItan4u7V",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-03T14:55:41+00:00",
-      "source": "BBC Technology",
-      "key": "bbc",
-      "cls": "src-bbc",
-      "flag": "🇬🇧",
       "articleLang": "en"
     },
     {
@@ -1025,18 +1097,6 @@
       "articleLang": "en"
     },
     {
-      "id": "X4xqyWjwSbCN",
-      "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
-      "summary": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
-      "date": "2026-12-03T08:44:05+00:00",
-      "source": "ITmedia AI+",
-      "key": "itmedia",
-      "cls": "src-itmedia",
-      "flag": "🇯🇵",
-      "articleLang": "ja"
-    },
-    {
       "id": "WqChgM2VOuBu",
       "title": "NEWSLETTER: Q&A: Inside AI's impact on hacking, defense, and the race to break encryption - Reuters",
       "summary": "NEWSLETTER: Q&amp;A: Inside AI's impact on hacking, defense, and the race to break encryption&nbsp;&nbsp;Reuters",
@@ -1046,6 +1106,18 @@
       "key": "reuters",
       "cls": "src-reuters",
       "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
+      "id": "zMufqQlqthCq",
+      "title": "AI’s hunger for memory chips is making smartphones even pricier in 2027 - South China Morning Post",
+      "summary": "AI’s hunger for memory chips is making smartphones even pricier in 2027&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWHpSM1o2NDhlVlFTb2tWbFFNd3RFZjBIaC1iQk1Fb0IzUHN1QklGcElRN3REeGxONHVPbGs3TkZCZVlwQ0xyRXk5LVdFR0ZRYjhjdjBmTHdpWjhIRDJJX1RqOW01X1I2MXlzVU5QOWpudFFFaE1WNjhlbzF1NkxzbFNpTE9IN1c5WlJtRmx2SlhTWXJJYkpXeXJyYlRWVXFqZGw1aTdYSjJPM1BoR0s4dllOZjLSAbQBQVVfeXFMUHJYMnJqY0JLSDhMOV9oWmNGNGVVNjVzaldHanM4TzhYaC1mR3NUdEdaeDRxd0xVZnVHNkxUNENZd1VjSHI1aUhkV2lmVHc4MGMtbnFfVGg3c0dYQjJTRW1sUHQxUm9TT2l6cmVfWDRHRS15TlhUUGExNDNoQXhGbUdFekN3SV9wcUFFMmdjREVzQ2dFZFhsM3MtRFZBVW5RUlNSRjNMMGZiWVREZjk4aGpVRjFS?oc=5",
+      "date": "2026-12-03T07:30:08+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -1094,18 +1166,6 @@
       "key": "koreaherald",
       "cls": "src-koreaherald",
       "flag": "🇰🇷",
-      "articleLang": "en"
-    },
-    {
-      "id": "MzjI6uKAi0pU",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "date": "2026-12-03T02:10:36+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
       "articleLang": "en"
     },
     {
@@ -1205,6 +1265,18 @@
       "articleLang": "en"
     },
     {
+      "id": "uwZCGoiBFxuH",
+      "title": "European leaders back industrial AI projects at Paris tech summit - Reuters",
+      "summary": "European leaders back industrial AI projects at Paris tech summit&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR3VGOHo5V0lRNmkxRTFEbUZ5ZkpnclBDc2lQZVBtRTdvZlpDM3BFRmVJdGctM2JoY2RidEFyX1piRUF0YTlJQXZMa2JUZVc0R0F0MmU4RjlFSmpYX3pTbThXS3BqelltdGNFaWJCdGdTUjlSLW1fU0NwUm1EZzluTlpWZnFGazJkQTN2VnN6ZExYbFh1SHI3cENSQlljR0dXclVoYzFob3NXM1pvdzRsam9IVllmT2JrM0llWDB6Z3lYWjQ?oc=5",
+      "date": "2026-12-02T20:43:43+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
       "id": "OU9W8dj7sNse",
       "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
       "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
@@ -1222,18 +1294,6 @@
       "summary": "NAACP eyes lawsuits against at least three AI companies, urges investment in diverse talent&nbsp;&nbsp;Reuters",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSW9oZ3VtZXBfZ2xoN0lreXJhWjdOckJzbGRkZ0VHQ0QzMEx2TlVEQTVSWHJMeWlqZllDMzZ1SlVsT2VYZC1YcnQ3R2Z5eS1tQ1FEWldMcHI5T0lLdFNuU2YwSGkxZ3JzMXhFTEc2anZZQTFSbXFGeDhURWZFazlnWjlxV3BRdExyZ3NTakhkeG96aHE1MWtVM0hrUGpYbjhpR0tUSlFEVnNaRVN6T09OWnBoVjRid29CRjM0?oc=5",
       "date": "2026-12-02T19:19:00+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "uNG+MI8X8xFw",
-      "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round - Reuters",
-      "summary": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
-      "date": "2026-12-02T18:19:41+00:00",
       "source": "Reuters",
       "key": "reuters",
       "cls": "src-reuters",
@@ -1298,18 +1358,6 @@
       "key": "scmp",
       "cls": "src-scmp",
       "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
-      "id": "2VmotGLbRT45",
-      "title": "Indian billionaire Premji commits $1.5 billion to venture firm for AI, hardware bets, Bloomberg News reports - Reuters",
-      "summary": "Indian billionaire Premji commits $1.5 billion to venture firm for AI, hardware bets, Bloomberg News reports&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUY0OVl1M0Vwa0lqUlZLalQ2ejItZXc3S0JCLTZNM0tNRHF1dEpZcjBDUnQ0YTNZaV90aUlHYjdha3o2M0dXTklVcHlhRXlJeW9tLXRHcjc4QlktTEJ6Sjc4Xzh6R2Rqa0xobEs0NlNXOVZoLXFYOVFZN0dKS2ZjNjlJQzJtRkhuQjhoazEtYkF6WWMtaWQwd1RSZllqdlFxdkl0YVFBb2gtWHBvUGxFelBGQ0NEU0dDZ3BRdDZXcw?oc=5",
-      "date": "2026-12-02T13:01:51+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -1382,18 +1430,6 @@
       "key": "reuters",
       "cls": "src-reuters",
       "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "DNe92hXYlI2v",
-      "title": "Japan’s answer to a shrinking army: 10,000 fewer troops, more drones and AI - South China Morning Post",
-      "summary": "Japan’s answer to a shrinking army: 10,000 fewer troops, more drones and AI&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGU4UGpCaTMwbE1LT1c4ZTlzWG03dUhoMTNXdXZaRk9PZmxrWjZSWThqQmhyUUp0WjBiVENWTmViUFBBU2hrT3QwYzRCS0N5Mm9NUFVXMFFQdzF2MUdXQUNicS14Z2lGQ01UcWk1SklMbkVWOFloV2U0eU5QWFJtX3dJdHdudWpqWXFfRmRnbldNUnRBNU1PNFd4SklFd3VNbGUwSUdWNXhjUzVDNFZBMDNxcHhrMVZDNjlJVHBWdXpYc1RfRTdj0gHHAUFVX3lxTE9QRVhHQTJJX3JJcU0xVWRBeGtQVHRDLThBb2pxM3VfX3N2aXluMjhoZFhpVkZZRnctNTJQMWU3UGlaWlFhNWQ5dUZEajMtRHpwSXoteXZvZkhQU2M5aWhnVmotVnVhbExuOXlVRTVfVkZmMGFKOHdadG51VFRKTkVFaHA1YWlCaU1Hd2RJSWo0d1hJNnBKZDJPVVNaeTR4WnltaVJlVFAtR2pTdTBVWE9yczBoYWpDUWhOSm9MOV9nWW1JUlRHWG8?oc=5",
-      "date": "2026-12-02T02:15:17+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -1558,30 +1594,6 @@
       "summary": "Global AI buildout faces bottleneck as MLCC makers max out capacity into 2027&nbsp;&nbsp;South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYlpQTndSZjAwNUdLOFZqVFJfRDFxUkx4TDcxLXgyTmtndEJNYWFhY1FWZEpQQk01dW9VTmgxRVVYc3l3TzVnblpHOUZGTDY2YWYxV04wa2hmdzVFalFLeWliQ2tKdk1LUmdIMGtka202TUg1SGpmazE2dGViWDBqcEdXWDhlY1MxN2VvVC1sRjhlOXRiVnlzRG94YmVVNWRmX2VidUhFRUJyX0RTNkExZVJoeEg1R2M1VDdtX080cW3SAcABQVVfeXFMTVp6Sm9rRFNHcnpLZ29tek5jejU2d2RtNjNyQ0tHUlBXck04dzN2MjQwc084SXV4NlpYUl9qVDBmNl9wTnFKY0lUaFhnTi1UaHNQb3Z6anQ1c2FFRi12cEhOMjE1OGZLbUZlcGZvbV9RbWw4VWRfNzhENFhyVnA5Y1V6dXFvMV9DVVl5b2J2aldwcGRNMmxZa1hTbnpJT0Z5d251UEZxMjV6UHhFLUhnVm9wR3NsZEh2Y2lVdVZJS2Nu?oc=5",
       "date": "2026-11-30T13:30:08+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
-      "id": "k536TfnEqDW6",
-      "title": "Why monetisation remains the missing piece in AI growth story - South China Morning Post",
-      "summary": "Why monetisation remains the missing piece in AI growth story&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQUE5aTBkRDdpMmpuWk1FNnJsVmE2Y2RCRHJBMmpZU1RNTkI5cHhyeXRvVVJDcnRQTEF6RVJrTlBTUDhBbkktVlNlc2FaYkQ1dFA5RF9hNWxla0VuLXZlQ2hEMVltSE5PVXNKUmNtVGNEVUJhcEhKOVJsaXlWRU9ablBfUWVtbGZydkFfS3FBTXM0N1hhUVNwNGFrM1FlcXhPV1hiZjFlbVNCWERX0gGsAUFVX3lxTE9qSVhrdGd1NnpBWG9Pay1LeTl6QkhjdXFuMHUzX1Mtc2JwdTNQZTNhUXViOWpxY1FtRHZ2SkZCYWJyOWlmQ1BrWGZoTFJockxMdElUd1lGTFNFV2o1SzlDYU5kV1dxRUJsNl9kT2J3VEl3bkZPdjVFR0ROcXN3MzBEMXlOWU9pcy1NS3FvdHEtRC1TX2FwUjFiRGk0c2VOclRNdDJncVhXcVBDZ1k?oc=5",
-      "date": "2026-11-30T10:30:19+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
-      "id": "OWkCwXpO6Bx8",
-      "title": "Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap - South China Morning Post",
-      "summary": "Mainland Chinese chip packager banks on US curbs, AI boom to close Taiwan gap&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakNUeHlpTm9CSkhZR1I2S00tZUl6T2NUVjFzdVhVN2lHeWE2d3VFdUF0LU1DMVVCTVdKS2lxYnJ4RHVETDA2MTBYRnRNb3MwWXpZYWJyQjRnNEJ2ME4ydURMNVlRNEhDNzJvVWtLMmowcUJpelFkaDBCUWdxSHFlQ1pPb003T0xqQlZFWXkwaTBsRG5xVzVhNk9iTGhhd0p0MTJKSjlVZ3VpOWhJeEtpdVlxbDFOZkdxMXlxOFBqQjQzNXBld3JoNUZxSGhsd9IBzgFBVV95cUxPWmdrWFVvNVFyMlQzbEptaEFBOWgtYzFCdS1hckx0Nlc2Ti1mZGotLThZajFMeUVLXzBpVEEzSEFta0xpd3MzbHJISW12Wkd0TjA5eEFJYUJKbWVFM0FEbms5anI1Qkx5M3pxeDlILXRxWm5idnJNODBUeENLT3oxX1ZIZG44V0haYkFTYkRGN2t1YVRTeUcycFRaQjU3UVNnOV92XzJPZFFsQ1VWemlxT1NVN1BQUXloRzdYLTJXLUxuRWhWenF3aDFnRW1sUQ?oc=5",
-      "date": "2026-11-29T13:00:11+00:00",
       "source": "SCMP",
       "key": "scmp",
       "cls": "src-scmp",
