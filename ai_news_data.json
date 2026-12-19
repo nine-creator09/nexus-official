@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T21:36:43.427916+00:00",
-  "articleCount": 136,
+  "generated": "2026-12-19T03:56:21.038300+00:00",
+  "articleCount": 132,
   "sourceResults": {
     "verge": {
       "status": "ok",
@@ -28,7 +28,7 @@
     },
     "itmedia": {
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     "bbc": {
       "status": "ok",
@@ -40,7 +40,7 @@
     },
     "france24": {
       "status": "ok",
-      "count": 5
+      "count": 7
     },
     "dw": {
       "status": "ok",
@@ -56,7 +56,7 @@
     },
     "reuters": {
       "status": "ok",
-      "count": 29
+      "count": 22
     },
     "economictimes": {
       "status": "ok",
@@ -64,6 +64,66 @@
     }
   },
   "articles": [
+    {
+      "id": "m2O8qYFK+Rx0",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "date": "2026-12-18T23:43:27+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "pc6AuVdUrx1A",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "date": "2026-12-18T23:04:08+00:00",
+      "source": "The Verge",
+      "key": "verge",
+      "cls": "src-verge",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "EWUxax4slqUK",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "date": "2026-12-18T22:37:33+00:00",
+      "source": "The Verge",
+      "key": "verge",
+      "cls": "src-verge",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "b1mLlzGgEqOM",
+      "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "date": "2026-12-18T22:33:36+00:00",
+      "source": "ITmedia AI+",
+      "key": "itmedia",
+      "cls": "src-itmedia",
+      "flag": "🇯🇵",
+      "articleLang": "ja"
+    },
+    {
+      "id": "ew6LF30qNwZl",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "date": "2026-12-18T22:19:44+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
     {
       "id": "O2lW9rEzoIz/",
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
@@ -98,18 +158,6 @@
       "key": "guardian",
       "cls": "src-guardian",
       "flag": "🇬🇧",
-      "articleLang": "en"
-    },
-    {
-      "id": "I2GDP9j9grwd",
-      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress - Reuters",
-      "summary": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5",
-      "date": "2026-12-18T19:10:09+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -365,6 +413,18 @@
       "articleLang": "en"
     },
     {
+      "id": "OiqoFRkg4oyt",
+      "title": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy - Reuters",
+      "summary": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHM5eWlGX2o4RU9vcW9kS2hkVU5GV00tb3REUzhxeE1DUW9RMEtHRUpJdUdXYUxzX1Q0LUVBM1Awc3prZ3JCVWstSktBNFF6dXJBa2VVeHFDUkFtVGxrYjloeUUtUkdiSWplbmpWb0hMa3NnNVlaa0ppTUZFUDRsaWZyOUQ0cS1EbTdxQS04TDU0SDVlZXhOMG9yTEZneDYzRkdDUXhGa25NR2xHQlpkOGJjQTRkQQ?oc=5",
+      "date": "2026-12-18T04:07:04+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
       "id": "Jg/jMZNB6tey",
       "title": "Will China’s AI-powered smart rifle cut sniper training from a decade to days? - South China Morning Post",
       "summary": "Will China’s AI-powered smart rifle cut sniper training from a decade to days?&nbsp;&nbsp;South China Morning Post",
@@ -449,6 +509,18 @@
       "articleLang": "en"
     },
     {
+      "id": "XWmKdA8KH8qX",
+      "title": "Character.AI gets court approval to sell its business for $25 million - Reuters",
+      "summary": "Character.AI gets court approval to sell its business for $25 million&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ?oc=5",
+      "date": "2026-12-17T23:04:58+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
       "id": "d1bCPVznvzgM",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
@@ -494,18 +566,6 @@
       "key": "reuters",
       "cls": "src-reuters",
       "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "N7Wxh7jRDr0n",
-      "title": "Why chip gaps and a price war with the United States threaten China's AI push - DW.com",
-      "summary": "Why chip gaps and a price war with the United States threaten China's AI push&nbsp;&nbsp;DW.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTJ1ZVB0NUw4bmhQSFdyVER1R3p6Q2xFYUQ2cnE1d2lGTGRKNkV6cHhfRHJydUp0Uk90bU5mbjFsQ2Zjb0FfX3B6VWVYa2hGeGxoRGJidUp2V004SDNGeWdTT1hFYU5CS0ZaTHctc1JYMzJ3SDJjOW5CNGU2cUdXZXRIRFVfUUQzQ3FvV1V2SDYxTW9INWfSAZYBQVVfeXFMUE1iR05TTkJUWC01U3F6T21xM2c2YzFXeE1sMmlhMVJDWGdxbUw2ZlRhYVJPbXBSOUJXaFd5WmNXYTluSzdnaS1EVm1yaktFT3NuOEo1MUJYWWVibjh4cWZOdXZRTjBwQ2ZWYUVDVnpVR3l3Qkl4Vjk3UWs3ZV9ZaV9vTG1jYUVyN1QyNFVpSzRKQU9XMTVR?oc=5",
-      "date": "2026-12-17T19:46:40+00:00",
-      "source": "DW Tech",
-      "key": "dw",
-      "cls": "src-dw",
-      "flag": "🇩🇪",
       "articleLang": "en"
     },
     {
@@ -595,7 +655,7 @@
     {
       "id": "80n+SxMxIejw",
       "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person",
+      "summary": "Claude can also now live translate a conversation with another person.",
       "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
       "date": "2026-12-17T18:00:08+00:00",
       "source": "TechCrunch",
@@ -737,6 +797,18 @@
       "articleLang": "en"
     },
     {
+      "id": "N7Wxh7jRDr0n",
+      "title": "Why chip gaps and a price war with the United States threaten China's AI push - DW.com",
+      "summary": "Why chip gaps and a price war with the United States threaten China's AI push&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLTJ1ZVB0NUw4bmhQSFdyVER1R3p6Q2xFYUQ2cnE1d2lGTGRKNkV6cHhfRHJydUp0Uk90bU5mbjFsQ2Zjb0FfX3B6VWVYa2hGeGxoRGJidUp2V004SDNGeWdTT1hFYU5CS0ZaTHctc1JYMzJ3SDJjOW5CNGU2cUdXZXRIRFVfUUQzQ3FvV1V2SDYxTW9INWfSAZYBQVVfeXFMUE1iR05TTkJUWC01U3F6T21xM2c2YzFXeE1sMmlhMVJDWGdxbUw2ZlRhYVJPbXBSOUJXaFd5WmNXYTluSzdnaS1EVm1yaktFT3NuOEo1MUJYWWVibjh4cWZOdXZRTjBwQ2ZWYUVDVnpVR3l3Qkl4Vjk3UWs3ZV9ZaV9vTG1jYUVyN1QyNFVpSzRKQU9XMTVR?oc=5",
+      "date": "2026-12-17T12:21:29+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
+      "articleLang": "en"
+    },
+    {
       "id": "G/d4x845e2T4",
       "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
       "summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set storyAn AI-generated likeness of Hollywood golden age great Clark Gable is t",
@@ -794,18 +866,6 @@
       "key": "wired",
       "cls": "src-wired",
       "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "OiqoFRkg4oyt",
-      "title": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy - Reuters",
-      "summary": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbHM5eWlGX2o4RU9vcW9kS2hkVU5GV00tb3REUzhxeE1DUW9RMEtHRUpJdUdXYUxzX1Q0LUVBM1Awc3prZ3JCVWstSktBNFF6dXJBa2VVeHFDUkFtVGxrYjloeUUtUkdiSWplbmpWb0hMa3NnNVlaa0ppTUZFUDRsaWZyOUQ0cS1EbTdxQS04TDU0SDVlZXhOMG9yTEZneDYzRkdDUXhGa25NR2xHQlpkOGJjQTRkQQ?oc=5",
-      "date": "2026-12-17T11:12:00+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -941,54 +1001,6 @@
       "articleLang": "en"
     },
     {
-      "id": "/6Mu/GfDTzwK",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "date": "2026-12-17T01:09:22+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "gCoEPILmu9qs",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "date": "2026-12-17T00:21:58+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "l8XJ/qoDkk34",
-      "title": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards - Reuters",
-      "summary": "Australia probes criminal links to cyberattacks as Albanese urges AI safeguards&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeTljT3hXSWR4MGtod1lXNG1GSEFpd00xSExmNUxaczJWU3pueWlDbG5aaG85clBBTlRiblFCcHlTUGxtZXZ0bmFDUkRnNWMzQ3A5dHdWVVJ4ZXVxQlFIS3ZTQmFVNFRlNHJEd1VrT215dlZOVGFOZTJtZnk3VVd5V05Oajd1eFJPdDM2TW11T3lDNFVqTWpQVk51TTdKUDgwaU5tZGNNbDZNY0dRbHZSZmcwOE95UEtJZnpaV0VGbnItYW9L?oc=5",
-      "date": "2026-12-16T23:32:36+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "XWmKdA8KH8qX",
-      "title": "Character.AI gets court approval to sell its business for $25 million - Reuters",
-      "summary": "Character.AI gets court approval to sell its business for $25 million&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ?oc=5",
-      "date": "2026-12-16T23:28:00+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
       "id": "RuAu+ceormbP",
       "title": "Google agrees to $1 billion children's privacy settlement over AI search - France 24",
       "summary": "Google agrees to $1 billion children's privacy settlement over AI search&nbsp;&nbsp;France 24",
@@ -1006,30 +1018,6 @@
       "summary": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement&nbsp;&nbsp;Reuters",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
       "date": "2026-12-16T22:11:43+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "orP1lRAO7uss",
-      "title": "Meta bringing AI token budgets in January to rein in costs, the Information reports - Reuters",
-      "summary": "Meta bringing AI token budgets in January to rein in costs, the Information reports&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZTFsNjNHQmtUeF80YXR2OTJ4YkdKSXdXSlFKOHNaMWhLZDhKVVRxcGpGNHQzRnhtOE1pa0lUdnZ2Z0NYMnVXb2VYaVNCc0VyVC13QWVlU21IamxRLVVNTTJSaDRYc29pZzN4TXM3VHRqZm15ckdwOWFyNWZzbDJYRjk5azlTTlJuM2gtOXB3MUxmRFZldnpabkNfTVYwQ2NUSjkxeWY4M3pKbzNadW5xRXltNDV1b2s?oc=5",
-      "date": "2026-12-16T22:01:41+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "ZNkA+hmLrulM",
-      "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say - Reuters",
-      "summary": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
-      "date": "2026-12-16T21:05:00+00:00",
       "source": "Reuters",
       "key": "reuters",
       "cls": "src-reuters",
@@ -1097,18 +1085,6 @@
       "articleLang": "en"
     },
     {
-      "id": "vl7zA99a6t1L",
-      "title": "Google scraps plan to force schools to allow AI summaries to use search",
-      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager",
-      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "date": "2026-12-16T18:20:59+00:00",
-      "source": "The Verge",
-      "key": "verge",
-      "cls": "src-verge",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
       "id": "+vFXKmuiLQYa",
       "title": "Italy's Seco sees AI boom driving revenue up 39% in 2027 - Reuters",
       "summary": "Italy's Seco sees AI boom driving revenue up 39% in 2027&nbsp;&nbsp;Reuters",
@@ -1130,18 +1106,6 @@
       "key": "reuters",
       "cls": "src-reuters",
       "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "8X5/Fndm5gAE",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of dep",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "date": "2026-12-16T16:33:19+00:00",
-      "source": "The Verge",
-      "key": "verge",
-      "cls": "src-verge",
-      "flag": "🇺🇸",
       "articleLang": "en"
     },
     {
@@ -1241,15 +1205,15 @@
       "articleLang": "en"
     },
     {
-      "id": "/VYIMJc1+iwZ",
-      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say - Reuters",
-      "summary": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-      "date": "2026-12-16T08:11:38+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
+      "id": "6aJmnVpUleOc",
+      "title": "Australia's hacking crisis a sign of AI future to come - France 24",
+      "summary": "Australia's hacking crisis a sign of AI future to come&nbsp;&nbsp;France 24",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenpycFcxaGlfZlpwTkViLUVNSVVzdUM1RjZ4d1FFTXozYllQR3VoZm1vZFpFQU1FaVpWNVowWnNDV256S0xYUElSMmpCZzBFcXBtd01qVUtUVVlUNjVKT3lHb1h5ZHgyN0hHb3lsODdnMHJUT1pBTjdLWHBHS1hMM2huMGZzUVpnRE9kWjFtSGNqRnB3QnE4UDBETTNjSVRKVWhr?oc=5",
+      "date": "2026-12-16T06:37:28+00:00",
+      "source": "France24 Tech",
+      "key": "france24",
+      "cls": "src-france24",
+      "flag": "🇫🇷",
       "articleLang": "en"
     },
     {
@@ -1274,6 +1238,18 @@
       "key": "koreaherald",
       "cls": "src-koreaherald",
       "flag": "🇰🇷",
+      "articleLang": "en"
+    },
+    {
+      "id": "yWroPhJfFNIV",
+      "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI - Reuters",
+      "summary": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5",
+      "date": "2026-12-16T03:06:40+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -1337,18 +1313,6 @@
       "articleLang": "en"
     },
     {
-      "id": "yWroPhJfFNIV",
-      "title": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI - Reuters",
-      "summary": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU25kOXJEV2YzV2xzRGxqOVZBWjFIWUwyOE10VXo3TzdSY3JMMlRyOTRtZUNTTElmX0Z3amptdm4ybFhwaUZUeHh3SDFFbU9KVWg3UWl2cHRhU3ZsdzdKdTdpQ2lNVGEzaUpPYVR0RFdtd2R5c1pSNTk5RHNLX0EwNHpicENOaUxUYXlCbGtvcFF5dmFuck1ZQk1nYWJ4WDd5RnVFbGRxUXdFczNycFE?oc=5",
-      "date": "2026-12-15T21:48:00+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
       "id": "mYrlLxoe4iwN",
       "title": "Tech Life",
       "summary": "A music streaming platform is banning fully AI-generated content.",
@@ -1358,18 +1322,6 @@
       "key": "bbc",
       "cls": "src-bbc",
       "flag": "🇬🇧",
-      "articleLang": "en"
-    },
-    {
-      "id": "VqqICv4cOP2Q",
-      "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say - Reuters",
-      "summary": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOU5kejlzdENSdlZWRFlKUVFVS2R2dnRGNG5EVU8tek5leEhONnRHaEZCWUp3V0thOTlmZzBMOElwQkRzbDREZ0tOZnRsVDBleWtiejhXNVhUeHdiUG1fLUI0bkxWMDUyelFVRlBxSDlReUVpQkhQWHNQSEJoMVk2RVZ5NDMwN0R0d0tnQ0hOR2FsVUhjdnp1RW5OU3p0YjdndExQRHJUMlpBWWRYZmJRc1JTYlgtZw?oc=5",
-      "date": "2026-12-15T18:08:35+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -1394,18 +1346,6 @@
       "key": "dw",
       "cls": "src-dw",
       "flag": "🇩🇪",
-      "articleLang": "en"
-    },
-    {
-      "id": "Dae0XdWzvvcf",
-      "title": "NEWSLETTER: Leaders discuss AI threats at G20 - Reuters",
-      "summary": "NEWSLETTER: Leaders discuss AI threats at G20&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMlVLSzZsaTFvVm9rZEk5SUhMb2s0WW00Nlp6U0hOV0dZRXNTYVk4Vmprc0JVb2VZTG5iTVMyNnpmMTQ3dWNhU2dRSDVLN2VjdG5FUlp2MzNINkF5OTJEaElzUjJDVXJaUXYyX0dPVTE5TDE1T3pEbk1EZ05jLTJnal81S2pKeHo5?oc=5",
-      "date": "2026-12-15T14:00:00+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -1529,9 +1469,9 @@
       "articleLang": "en"
     },
     {
-      "id": "2YhC7aOXVTM7",
-      "title": "Opinion | How Cold War guardrails can help the US and China contain AI risks - South China Morning Post",
-      "summary": "Opinion | How Cold War guardrails can help the US and China contain AI risks&nbsp;&nbsp;South China Morning Post",
+      "id": "1LGcBjAEU4X+",
+      "title": "Opinion | How Cold War guard rails can help the US and China contain AI risks - South China Morning Post",
+      "summary": "Opinion | How Cold War guard rails can help the US and China contain AI risks&nbsp;&nbsp;South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSnFYMkp3bG1HeW82MGtHSmtwX1ZpdDVLM2pCUnV6SV90UUM5cTdkeVBPNUFnUHJEX0xFYlMyQk8tTVl1VnFfcTVwcm1JOWRqYWQ1UnVpMk9vLVdDZXQ3dHg4OHFhODMyNU14REhZNW9CMDBZV3ktSUxjRnNERXNXTmpPWktxTmx0LVlCVWEtTEE2MTZZcGV4WXNoeDZUZi1PYTRZWUNPSVV4UVpLZGZfYmZGbEpmdDkxWjdpQzlR0gG-AUFVX3lxTE9BeXpSbER3SHRiVzJqdXdmUnBRUlZ5Z3FTVTNGR1ViYVBDMXlvaVJXc1Y0NzFpT2JCaFdydVp2N0pFOXF1NUVVQVh3X0JqZ3ZJck1GejFmNXRxeG1GaGhxaEtGaU0yc3Q2VUVneElQSkNOV1lxRjBaQjVQUWhUeXF4TFFkSU9yUDJwaEVXV0hGaW1XdXA1VEc0OE5VZjdMNjVSSFJMNldhNmttSXFILWd6bVZMRGZkTW9EYWhuRnc?oc=5",
       "date": "2026-12-14T21:30:05+00:00",
       "source": "SCMP",
@@ -1586,6 +1526,18 @@
       "key": "scmp",
       "cls": "src-scmp",
       "flag": "🇨🇳",
+      "articleLang": "en"
+    },
+    {
+      "id": "7ard352bkmEI",
+      "title": "Actors and influencers in China see their faces stolen for AI content - Focus - France 24",
+      "summary": "Actors and influencers in China see their faces stolen for AI content - Focus&nbsp;&nbsp;France 24",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUm1xSU5JUmZrbFFtcmRjU016OVBaaHU1X2VtX3hnZWRwWVo1X0NyZVJiZ1h2YThNNVM4YjBCQ0F6MXNiVGpGVjFPdEpvM083RkQ2UlJBM0pzRm5iNVlBYUljNWxDSG55TzJEek5LUlBycURsZzl3WVdqV1ZNMUlhMHRyU2g1T2Rac01Kd0RkMDR6cUpUV0NoUHhSQzh5dkxHSS04ektoV0RhNW5VeFJWb1l3NVVhNnBmNG5kVlR3?oc=5",
+      "date": "2026-12-14T12:03:00+00:00",
+      "source": "France24 Tech",
+      "key": "france24",
+      "cls": "src-france24",
+      "flag": "🇫🇷",
       "articleLang": "en"
     },
     {
