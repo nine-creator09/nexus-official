@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-19T20:53:41.646463+00:00",
-  "articleCount": 129,
+  "generated": "2026-12-20T03:44:53.521178+00:00",
+  "articleCount": 130,
   "sourceResults": {
     "verge": {
       "status": "ok",
@@ -28,11 +28,11 @@
     },
     "itmedia": {
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     "bbc": {
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     "guardian": {
       "status": "ok",
@@ -52,11 +52,11 @@
     },
     "scmp": {
       "status": "ok",
-      "count": 28
+      "count": 26
     },
     "reuters": {
       "status": "ok",
-      "count": 19
+      "count": 20
     },
     "economictimes": {
       "status": "ok",
@@ -64,6 +64,54 @@
     }
   },
   "articles": [
+    {
+      "id": "fBkLejwCrgk0",
+      "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
+      "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breachesReader callout: tell us your experience with the Woolworths on",
+      "link": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
+      "date": "2026-12-20T02:27:23+00:00",
+      "source": "The Guardian AI",
+      "key": "guardian",
+      "cls": "src-guardian",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "hwx6vjpdVqB8",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T00:40:33+00:00",
+      "source": "BBC Technology",
+      "key": "bbc",
+      "cls": "src-bbc",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "ojZJSEPeEYzD",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-19T23:05:29+00:00",
+      "source": "BBC Technology",
+      "key": "bbc",
+      "cls": "src-bbc",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "5Ri1Kt7NpYmL",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "date": "2026-12-19T22:32:15+00:00",
+      "source": "ITmedia AI+",
+      "key": "itmedia",
+      "cls": "src-itmedia",
+      "flag": "🇯🇵",
+      "articleLang": "ja"
+    },
     {
       "id": "lDydJpy4NuY5",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -89,6 +137,18 @@
       "articleLang": "en"
     },
     {
+      "id": "ArAMfF0LPnze",
+      "title": "US retailers pull sex-talking AI kids toys before Christmas shopping season - DW.com",
+      "summary": "US retailers pull sex-talking AI kids toys before Christmas shopping season&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTBFdTJmOFMtYXAtMi1vR3FBcFRiWFFSb2xoanRFTDFVa01lTThwMnBmRnRFeFlsVHhmUFBDOS1xTHJpRUdfNWZCQUpsekJvdWxlM1E3VmE5OTY5OENUUFlDZnZlaDJmVTdSRFNIdnQyYnJ3MzRRVXJpRElMNzRFcTVPYTU4U1NkRGtXd0FGbXPSAZABQVVfeXFMTjJ2czRNYUdIVEJZaklJSV9VYldJYW5adUJFMTJWX1BheGR2UEQ3WVNTc2NybWZGZ1ZHMmltY1VCU1ZDb2RRNktGSVNDTkJCMEkxY3FmcmNfSnQyY3JOMEdWaldmdUliUVFhS2hfR1dpcGZUaEE2aFVmVzEySlF3SklXMVk0X3dBejRkbTZ2MTF4?oc=5",
+      "date": "2026-12-19T17:34:30+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
+      "articleLang": "en"
+    },
+    {
       "id": "MjUd9i6jHOkt",
       "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
       "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts sayA wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, acco",
@@ -98,18 +158,6 @@
       "key": "guardian",
       "cls": "src-guardian",
       "flag": "🇬🇧",
-      "articleLang": "en"
-    },
-    {
-      "id": "ArAMfF0LPnze",
-      "title": "US retailers pull sex-talking AI kids toys before Christmas shopping season - DW.com",
-      "summary": "US retailers pull sex-talking AI kids toys before Christmas shopping season&nbsp;&nbsp;DW.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTBFdTJmOFMtYXAtMi1vR3FBcFRiWFFSb2xoanRFTDFVa01lTThwMnBmRnRFeFlsVHhmUFBDOS1xTHJpRUdfNWZCQUpsekJvdWxlM1E3VmE5OTY5OENUUFlDZnZlaDJmVTdSRFNIdnQyYnJ3MzRRVXJpRElMNzRFcTVPYTU4U1NkRGtXd0FGbXPSAZABQVVfeXFMTjJ2czRNYUdIVEJZaklJSV9VYldJYW5adUJFMTJWX1BheGR2UEQ3WVNTc2NybWZGZ1ZHMmltY1VCU1ZDb2RRNktGSVNDTkJCMEkxY3FmcmNfSnQyY3JOMEdWaldmdUliUVFhS2hfR1dpcGZUaEE2aFVmVzEySlF3SklXMVk0X3dBejRkbTZ2MTF4?oc=5",
-      "date": "2026-12-19T16:47:13+00:00",
-      "source": "DW Tech",
-      "key": "dw",
-      "cls": "src-dw",
-      "flag": "🇩🇪",
       "articleLang": "en"
     },
     {
@@ -158,6 +206,18 @@
       "key": "verge",
       "cls": "src-verge",
       "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "sJbA/KBN5xuc",
+      "title": "Wang Yi calls for joint AI guard rails as China-led body holds first council - South China Morning Post",
+      "summary": "Wang Yi calls for joint AI guard rails as China-led body holds first council&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM1gwaHNqbnJIVk5VeHZLOFZFbkkyUkR3eHdGMW1yUldETGRjUzg3ZGRrVWhjdHVLMHNpa294T3R5OG1HQUplLXh2S3QwSU1iNVotUl9Uc2IyY1dxVUJzX3ZyZnhQWDVyYnVBV2V0aGgxSVNWSXdjelAtWGpHUGJxUm1SQm5nSUdWRFVLTWxVZ21KV2N4bzdxRmpid05LVEVQV1BmZU9QZmtkTFE5N0xQVW1ZYkgyTDNteVA3ZE5XbmltdTByYVdDV3lwSVlXZVhk0gHQAUFVX3lxTE0yaWFxQVREZHVVTnNBWFhPN3E4MkFsVWMtTXJ2U0FFdkFabmpJeXJVZXo5UHNHbkg3eW53WTBxdTdDLU5ENEFFRzkzdE5rYm1hWWhxVlZyQ3FVWXNQNDdUQ0JPQmZMMTlyWmpDVjBiQXNkODFPZ1p1dFNEM1ZKMVQ4S0dIZ0tFMEZ0b3JiRTRCZFBhRkRpYVIwOEhDLWhkbHBUaXMyb0pXclZQT1d3ZV9Dd1dld3BvTDE3ZDN6OUhnTnRwSUNGR0N6VmRQdVFuZVA?oc=5",
+      "date": "2026-12-19T13:49:50+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -221,6 +281,18 @@
       "articleLang": "ja"
     },
     {
+      "id": "y3T8Q1N/egdQ",
+      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters",
+      "summary": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
+      "date": "2026-12-19T09:00:32+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
       "id": "iVKrKfJEVaFk",
       "title": "FAA officials push for AI to take some air traffic control duties, NYT reports - Reuters",
       "summary": "FAA officials push for AI to take some air traffic control duties, NYT reports&nbsp;&nbsp;Reuters",
@@ -236,7 +308,7 @@
       "id": "9SQIv5k82vHx",
       "title": "Chinese researcher uses OpenAI to crack encryption maths before being banned - South China Morning Post",
       "summary": "Chinese researcher uses OpenAI to crack encryption maths before being banned&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb09rYkNaWkhGdElHTFNYMXpsa21XaXdRbDQ2WFJuTGZaWENFN2dheDJBcVFzcVZiZXlpVURIbHdIZEhSdmJwd2oySWxTUU5IcFFxVXdIUEZGQTFXNmtwUVlqZGlKSlpRMGZ6UjBFdXIxcFFQX1Z2M3dIYWRvUFZscmM5azViRnYtbUVxcnF3MkFZYnJCaERBMlA1bkhXb1BFQmR4WnpISkc1U08tR3NnV3Eza0hSbkt5UEZmbdIBvAFBVV95cUxPb09rYkNaWkhGdElHTFNYMXpsa21XaXdRbDQ2WFJuTGZaWENFN2dheDJBcVFzcVZiZXlpVURIbHdIZEhSdmJwd2oySWxTUU5IcFFxVXdIUEZGQTFXNmtwUVlqZGlKSlpRMGZ6UjBFdXIxcFFQX1Z2M3dIYWRvUFZscmM5azViRnYtbUVxcnF3MkFZYnJCaERBMlA1bkhXb1BFQmR4WnpISkc1U08tR3NnV3Eza0hSbkt5UEZmbQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcDhQd2tZd2ZrMEtpTVN0bmFGUF9JUzVQUEtmTzEyMy1DeV9nSnJpRkJJLWdDM3QteE9MaHdJdjc5TW53Wm9sZWJ2d0xVQ1ZuOVAydXdLUU8zV3pVWW1LeFNHcUF0SU1HQ3pIejhJSnJ0XzY4a2hyZ1dVZXV5QXItMDU3WjNhN0NGY0dwZ3ZfTGdBLU4wcW1UTlFrSE1RNHVDNEk0TWRIOXNxU0IzTXgxX0hib1ZRdWt1ODJ0X9IBvAFBVV95cUxPb09rYkNaWkhGdElHTFNYMXpsa21XaXdRbDQ2WFJuTGZaWENFN2dheDJBcVFzcVZiZXlpVURIbHdIZEhSdmJwd2oySWxTUU5IcFFxVXdIUEZGQTFXNmtwUVlqZGlKSlpRMGZ6UjBFdXIxcFFQX1Z2M3dIYWRvUFZscmM5azViRnYtbUVxcnF3MkFZYnJCaERBMlA1bkhXb1BFQmR4WnpISkc1U08tR3NnV3Eza0hSbkt5UEZmbQ?oc=5",
       "date": "2026-12-19T02:00:13+00:00",
       "source": "SCMP",
       "key": "scmp",
@@ -893,18 +965,6 @@
       "articleLang": "en"
     },
     {
-      "id": "mDBSlSHU6+ES",
-      "title": "HSBC prevents AI agents from accessing customer accounts",
-      "summary": "Lender says autonomous assistants could ‘go astray’ and banking needs ‘safe route’ before it fully embraces technologyHSBC is preventing AI agents from accessing its customers’ accounts after warning",
-      "link": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
-      "date": "2026-12-17T13:33:05+00:00",
-      "source": "The Guardian AI",
-      "key": "guardian",
-      "cls": "src-guardian",
-      "flag": "🇬🇧",
-      "articleLang": "en"
-    },
-    {
       "id": "d+syCiL/JMYX",
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It",
@@ -1085,18 +1145,6 @@
       "articleLang": "en"
     },
     {
-      "id": "uepVwDBPZO7F",
-      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-      "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-      "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T01:19:32+00:00",
-      "source": "BBC Technology",
-      "key": "bbc",
-      "cls": "src-bbc",
-      "flag": "🇬🇧",
-      "articleLang": "en"
-    },
-    {
       "id": "cYorZu1OQCi/",
       "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters",
       "summary": "Four US states sue American, Chinese AI giants, demand independent safety oversight&nbsp;&nbsp;Reuters",
@@ -1205,18 +1253,6 @@
       "articleLang": "en"
     },
     {
-      "id": "/2gw0mycelN9",
-      "title": "ByteDance CEO: AI short dramas aren’t eating all our compute - South China Morning Post",
-      "summary": "ByteDance CEO: AI short dramas aren’t eating all our compute&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMXN3eVJzX0NBWGxpSkU5eEhPZ0plYzlPZl9FZGNtS053X2Q0eU5Kb2paRWhZRE9jWEFyTHRsNW82UFhuWU03WjYxdTU3eEF4NG9vMElFSVNWcFgxcjkyRWh1RnBibDVtVmZ5RndOcV9FRDFNU3d2MTMzWjExaWNqRmlnWmwtczF4cjM1NVpManVFSl9sRGJ4OTRTZTN5ZFl2bzN6YkR2OS1XQ3FWaGZTWTFYZnrSAbQBQVVfeXFMTXpkemZvVDlmZkZYajFEXzhDNHNXa0lsYUtISkJLWmVUOWNTc0JnZ0h6QW92Q01lRUtVV1IwQ0ZMcGktT3NjOTBlZUZvSFBNa19FTl8tbWxHT1QzUHAtY0kzLXJWZGpfXzNrNkVrcFlIMVFUR0w5bC1VY0FmcXlzSnpDc0tzb0YxZE9XT3FJOEpkbC1KTEdkR2xxUk1MZDZBQ29oTTNZY2l0RjZNUGtlSnZWS2NL?oc=5",
-      "date": "2026-12-16T13:30:06+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
       "id": "Txq9I5LcpWP6",
       "title": "Modernizing enterprise infrastructure for AI",
       "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders ar",
@@ -1238,18 +1274,6 @@
       "key": "reuters",
       "cls": "src-reuters",
       "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "7WUIiHweyfld",
-      "title": "‘Stupid chip’: Trump marvels at Anthropic’s rise at G20 dinner with Xi - South China Morning Post",
-      "summary": "‘Stupid chip’: Trump marvels at Anthropic’s rise at G20 dinner with Xi&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ2xpc0gwSHZrMVJLTHlCeGhvM0hRNVRkNHFuUXA2OTZBa0ZZeUxnYmpPNWNfbWQycUFRM2xWeDQ1SkhNYkQwaTFfZ203ZE1jb2J3X292T1NmSXVkU1JKRnlTcUs4c1ViUVNfR0hBdDUwWkx5YVVHZlVrNTdxQ29RS05HQzk2R3ZKbnMyQzNHdER3VDdHQnZMaE1CclJrM2YtX3BPb3FMbmZGUdIBqgFBVV95cUxQcXdaSXk3TlJZbnNwQXhoMlQtb1hyS19peFdzN01KZVQtc0s1Q29uQ2RXeGV5WkZjaDNYQ0t1ZmxCS3JWMkUtTVVidFlLRmlRbnQtWnZPdHRaTnVsczJWanh0cWZyMi0xZnN0dFFpblJLRkdDY01hbHNJNWR3NjU1RTBHQTBrbHlCRUVJQWhKVkowTUhINThaOWtSOGJfOVhPQUNvZE9yUno3dw?oc=5",
-      "date": "2026-12-16T10:37:15+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -1306,6 +1330,18 @@
       "summary": "‘Find me a jacket’ -- the AI request dividing Korean retailers&nbsp;&nbsp;The Korea Herald",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YdU9jbXpSNDFTeTRnY2VxUkdwSGZhdFkxbElMdEJaZDkzb2VST2Q4azlBWkxscjJ2bGxnZUlwWlZzd05BWTNRRmNRemZTZUZOWEZDSy12WQ?oc=5",
       "date": "2026-12-16T06:22:01+00:00",
+      "source": "Korea Herald Tech",
+      "key": "koreaherald",
+      "cls": "src-koreaherald",
+      "flag": "🇰🇷",
+      "articleLang": "en"
+    },
+    {
+      "id": "EoV/BjWT4vS/",
+      "title": "Galaxy bets on AI, robotics to hedge G-Dragon risk ahead of IPO - The Korea Herald",
+      "summary": "Galaxy bets on AI, robotics to hedge G-Dragon risk ahead of IPO&nbsp;&nbsp;The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6cXVXdmtlaEVPcmxObXZ3emlrYlRQcF93SEEtRnBsaFYtSnoxUlJwLWN2Z2dlMFdqc2lmcTlqbXJrd2c2clBPTkdaM3MyY3dCWlBVa1BZUQ?oc=5",
+      "date": "2026-12-16T06:12:34+00:00",
       "source": "Korea Herald Tech",
       "key": "koreaherald",
       "cls": "src-koreaherald",
@@ -1390,18 +1426,6 @@
       "summary": "‘Completely solved’: Chinese student’s AI breakthrough claim sparks furore&nbsp;&nbsp;South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNzNNMHVJMlFDeFFLalFjaGVDcUhpX2lLLUJxUGFqQWpYWC10d0lhYTNoNm5fbnZGWTBwRVlhY2ZTVnViY25XN1hMaUN5NW1YVzAyUlkzZFh6Y081YmdNVFRoTE9WNURlaVE4WnNRMnoyMVNVUExHSWx4TkxqY0ZkNFhDV0VKbjlLZF9KQ3IxS0pEcU1WdlhFWmJfYlBMTjF5b3FXcjZCbnN1THQzVEY2dURBS0tTY3FCVkhtdzJKSHHSAcABQVVfeXFMTm9iaDBtOWVCN2w5QVpvZUs5aDNlbVZuWHBwd0VOYlFpZ0MwSWt6YUFXVFBZUzRTMmRDRElTZFluV0lsOVptYUVFS0xUcll6bmRjT2UxTW0wNDFES092ejk2VU9vZVNLdzRzaDNoZUxHVUhhNndyenVxRnQ3OHpONGJSNG5IdUROQkNWdjVOaE9DQjV5Mlk5WUE3aDVQdnlkUVZaaUhsUThjZmxCbkFycklrNHdpQmJSekl1UlpaRmhw?oc=5",
       "date": "2026-12-15T13:00:10+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
-      "id": "5j8Kit0r4ddr",
-      "title": "Pope Leo decries dangers of AI warfare, outer space militarisation - South China Morning Post",
-      "summary": "Pope Leo decries dangers of AI warfare, outer space militarisation&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3FzY1VnUkVpQnJZNTNEVWc2STVCQmhwTXBreFdzYWpRYjVRUHM4THV2bE1kYUUtYVM1dWVFRlBBTWg2Z2RzTGRDRHpXQUdESDVkZTNCa05CcnlBb0VTWEtQRkZMTnBVOWRHbHZ4UEJ3d2h5LWs5ekpwTzdkYUpnRlR3OUJCdlJoRGpTMUV4dXEweHhSN0ttai1DTUkyS24ta3FmYnZCTjU3dGVfM2NzclNFLVl4c19z0gG4AUFVX3lxTE12NVFiN0dzbzJoZGxmUnBMRmxIU19seEV6NzVfTHRHd2JqY1MwVWs5bkRvaUZETHRRNUZUZ0w3d2p1Q3VsQXhiNWZTSktYU2Y1enptQmNxbmpFZGFGYk1PenhrenVJUXl5UjB5eFhtV1lHdE9ZNy0ydWRkNjdJY0ZpaEUzd3hqNFZaM19rYk1zdEQtTnZlOWVDcmdCQ0VoNU9DQ1RSWTVKZXYwWXZBRHRwLUliZ1B5NmU?oc=5",
-      "date": "2026-12-15T12:55:46+00:00",
       "source": "SCMP",
       "key": "scmp",
       "cls": "src-scmp",
@@ -1526,18 +1550,6 @@
       "key": "scmp",
       "cls": "src-scmp",
       "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
-      "id": "LXskyAqEaWrl",
-      "title": "Korea's AI drive finds an audience beyond the tech sector - The Korea Herald",
-      "summary": "Korea's AI drive finds an audience beyond the tech sector&nbsp;&nbsp;The Korea Herald",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlSkVMb0hlMnMyZTJYYUotYWFmSXNQZkRfZ2xsOWg3MWNqRlllcXBXZWR6djhKSnVIWERkNG9tcW9JS2hjM0hWVEJwUk5FZ0sxTUUtZ0lITQ?oc=5",
-      "date": "2026-12-14T13:26:14+00:00",
-      "source": "Korea Herald Tech",
-      "key": "koreaherald",
-      "cls": "src-koreaherald",
-      "flag": "🇰🇷",
       "articleLang": "en"
     },
     {
