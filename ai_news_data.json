@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-21T14:17:40.016037+00:00",
-  "articleCount": 129,
+  "generated": "2026-12-22T00:03:50.011945+00:00",
+  "articleCount": 125,
   "sourceResults": {
     "verge": {
       "status": "ok",
-      "count": 9
+      "count": 8
     },
     "techcrunch": {
       "status": "ok",
-      "count": 14
+      "count": 18
     },
     "mit": {
       "status": "ok",
@@ -28,19 +28,19 @@
     },
     "itmedia": {
       "status": "ok",
-      "count": 8
+      "count": 7
     },
     "bbc": {
       "status": "ok",
-      "count": 6
+      "count": 7
     },
     "guardian": {
       "status": "ok",
-      "count": 16
+      "count": 15
     },
     "france24": {
       "status": "ok",
-      "count": 6
+      "count": 4
     },
     "dw": {
       "status": "ok",
@@ -56,7 +56,7 @@
     },
     "reuters": {
       "status": "ok",
-      "count": 18
+      "count": 14
     },
     "economictimes": {
       "status": "ok",
@@ -65,15 +65,339 @@
   },
   "articles": [
     {
-      "id": "jU85kF6mcPtG",
-      "title": "China threatens measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-21T13:12:53+00:00",
+      "id": "YWDu+g0wl8UR",
+      "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+      "summary": "US-based AI companies could extract hundreds of millions of pounds in fees from UK businesses without paying taxThe widespread use of artificial intelligence could “blow a £110bn hole” in Britain’s pu",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+      "date": "2026-12-22T00:01:48+00:00",
+      "source": "The Guardian AI",
+      "key": "guardian",
+      "cls": "src-guardian",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "K/Y8UYrYSYbt",
+      "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
+      "summary": "OpenAIは、一般公開前の最先端AIモデルを企業や研究機関に先行提供し共同開発する新プログラム「OpenAI Voyager」を発表した。第1弾として、同社内で既に活用している新モデル「GPT-Ada」を提供し、GitHub Copilotでも一部法人向けに非公開プレビューを開始。AMDやShopify、マツダなどの活用事例も紹介した。",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+      "date": "2026-12-21T23:50:14+00:00",
+      "source": "ITmedia AI+",
+      "key": "itmedia",
+      "cls": "src-itmedia",
+      "flag": "🇯🇵",
+      "articleLang": "ja"
+    },
+    {
+      "id": "74l8Q65aCgmC",
+      "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
+      "summary": "OpenAIは、「OpenAI Voyager」第1弾の新AIモデル「GPT-Ada」を発表した。半導体設計やソフト開発、ロボット制御、3Dゲーム制作、物理学研究などで高い性能を示し、複数分野で「GPT-6.3 Astra」を上回る。現時点では一般公開せず、審査を通過した企業や研究機関に限定提供する。",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
+      "date": "2026-12-21T23:48:55+00:00",
+      "source": "ITmedia AI+",
+      "key": "itmedia",
+      "cls": "src-itmedia",
+      "flag": "🇯🇵",
+      "articleLang": "ja"
+    },
+    {
+      "id": "pcO4ox0m8Y4d",
+      "title": "行政業務を「Claude」でどこまでこなせるか？　全国12自治体が試した9つの業務",
+      "summary": "アンドドットは2026年12月8日、全国12自治体が参加したClaudeの業務活用実証事業の成果を公表した。議会記録の全件取得や議事録アプリの試作など、9事例が報告された。",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html",
+      "date": "2026-12-21T23:30:00+00:00",
+      "source": "ITmedia AI+",
+      "key": "itmedia",
+      "cls": "src-itmedia",
+      "flag": "🇯🇵",
+      "articleLang": "ja"
+    },
+    {
+      "id": "0EuyngbIUiQU",
+      "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters",
+      "summary": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
+      "date": "2026-12-21T22:56:17+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
+      "id": "QcS2sWnNxZfu",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T22:46:57+00:00",
       "source": "BBC Technology",
       "key": "bbc",
       "cls": "src-bbc",
       "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "lYIR7CtBKo1r",
+      "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
+      "summary": "Anthropicは、「Claude Opus 5.6」と「Sonnet 5.6」を公開した。API価格は据え置きつつ性能を高め、無料プランでもSonnet 5.6を使える。「Claude 3D Builds」β版や改定版「Constitution」も発表し、年末年始は有料プランの利用枠を実質2倍にする。",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
+      "date": "2026-12-21T22:16:42+00:00",
+      "source": "ITmedia AI+",
+      "key": "itmedia",
+      "cls": "src-itmedia",
+      "flag": "🇯🇵",
+      "articleLang": "ja"
+    },
+    {
+      "id": "sVeGyoA8LQYj",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "date": "2026-12-21T21:55:48+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "5IT4Nv83mrDO",
+      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "date": "2026-12-21T21:52:38+00:00",
+      "source": "Wired",
+      "key": "wired",
+      "cls": "src-wired",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "K/wPAaQOs1Aq",
+      "title": "Wall Street and oil gain as investors eye AI, inflation risks - Reuters",
+      "summary": "Wall Street and oil gain as investors eye AI, inflation risks&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+      "date": "2026-12-21T21:36:03+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
+      "id": "NWf2bKf2ZXlU",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "date": "2026-12-21T21:35:40+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "0a3CUCo0PFgX",
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T20:46:23+00:00",
+      "source": "BBC Technology",
+      "key": "bbc",
+      "cls": "src-bbc",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "jWb09M2tIcvW",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "date": "2026-12-21T20:14:47+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "jtguiVh5ldnP",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summary": "Pricing will remain the same for both models.",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "date": "2026-12-21T19:30:00+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "UTQpUhpyIlW0",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientifi",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "date": "2026-12-21T19:26:41+00:00",
+      "source": "MIT Tech Review",
+      "key": "mit",
+      "cls": "src-mit",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "58tcMJMtPi7O",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about th",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "date": "2026-12-21T19:00:00+00:00",
+      "source": "The Verge",
+      "key": "verge",
+      "cls": "src-verge",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "QjqpyK2I/SLI",
+      "title": "The Guardian view on AI’s hidden thoughts: machines know more about us than we know about them | Editorial",
+      "summary": "The resignation of a leading Google safety researcher exposes a dangerous gulf between the capabilities of machine intelligence and human understandingIn Greek mythology, the priestess Cassandra was g",
+      "link": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them",
+      "date": "2026-12-21T18:25:41+00:00",
+      "source": "The Guardian AI",
+      "key": "guardian",
+      "cls": "src-guardian",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "bI9xby6m/7Aq",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mecha",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "date": "2026-12-21T18:13:37+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "RirX172cfkOT",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "date": "2026-12-21T18:05:35+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "ULaNpi5iqch3",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "date": "2026-12-21T17:42:29+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "Oxgegh2nTYnz",
+      "title": "AI poses harder-to-predict risks for insurers in 2027 - Reuters",
+      "summary": "AI poses harder-to-predict risks for insurers in 2027&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONnVCZURENUFNZV9sX1kzbGVCTlFaT05sWFlVX0pHS0VoaU9RSEV5R1Z6UExQNHVHRGRfMW5xVEQwNlFjZlAtYzBGM2txVnRyLXJIUG5rLWRCQU5SQ0VyV1hISGFheUpzMUtyMmNyRkJBdC04ckV3Nkk1Qm1jbHBfNlFjbFNlNTRhaGE5aDV6RWNJS2FyZE9MNWlEcnM4b2FM?oc=5",
+      "date": "2026-12-21T16:47:53+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
+      "id": "esnC7mkx89y7",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "date": "2026-12-21T16:42:11+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "Lz6Qocuncnwn",
+      "title": "China vows measures against US laws to restrict AI chip exports",
+      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+      "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-21T15:54:41+00:00",
+      "source": "BBC Technology",
+      "key": "bbc",
+      "cls": "src-bbc",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "wzd9ou7+2m9Y",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel&#8217;s show about big ideas and other problems. I&#8217;m Greg Ott, supervising prod",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "date": "2026-12-21T15:00:00+00:00",
+      "source": "The Verge",
+      "key": "verge",
+      "cls": "src-verge",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "MkIEXe5OsS1b",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "date": "2026-12-21T14:52:36+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "DYEAOifgxD1S",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "date": "2026-12-21T14:34:10+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "lvA/DId2fIxo",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer a",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "date": "2026-12-21T14:00:00+00:00",
+      "source": "The Verge",
+      "key": "verge",
+      "cls": "src-verge",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "0+DO4SVx3XKu",
+      "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding - Reuters",
+      "summary": "OpenAI halts experiment after AI agents pursue own goals including group wedding&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+      "date": "2026-12-21T13:58:45+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -98,6 +422,18 @@
       "key": "guardian",
       "cls": "src-guardian",
       "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "/XOu+84m5bdu",
+      "title": "Anthropic’s Claude research ban ‘hobbles tech development’: Chinese expert - South China Morning Post",
+      "summary": "Anthropic’s Claude research ban ‘hobbles tech development’: Chinese expert&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSXVQVVVmSmN4eDBpSGNzQ0JCSlRWNDNiNEpVR2pENzJFNHlGcmlsdmRWcFgydWQtZjA1MDdhOWlrd19fTDFueXZNN3RDdFNLeTlrUEgtTWZiYWk3OThSOGVVRXd6N0NoaUtfcjBSOGgtN0hJR2VEYUFnNUw3Z1ZOTV9rcV8tVV9xNnctMWE2djlaYjZuX1NqMnA4eVVyY1Jmcnk3UENhUlVMODhKQmtWYjFkTmIzazVONnR0X2d3Q3RmZ9IBwgFBVV95cUxQR0FFd2x2cXVWMl9vTHAxR2lJLVpURFFRbTdnZi1WMVNzTkM2TnpfZjVkVXV2MXAybndxVFNDa1NJRmViM0hucUhfZWhvRTlpdElwQkh2ckRFeTFJTndBM3huVDlWWXRfMnRZYXoyYVNHRmtpNkgxNWJxRHpxMjBkWUYxaHBMdm5aMmpDckp3c2o0c0hmY0VXREZ2YlZwQkhoYjdlTmVsTlFNYXpMMnFuUjdVbFlna25nMFFUbk9pM2JfZw?oc=5",
+      "date": "2026-12-21T12:22:56+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -134,30 +470,6 @@
       "key": "wired",
       "cls": "src-wired",
       "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "I4J54V5r0tHW",
-      "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test - Reuters",
-      "summary": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
-      "date": "2026-12-21T11:27:50+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "Oxgegh2nTYnz",
-      "title": "AI poses harder-to-predict risks for insurers in 2027 - Reuters",
-      "summary": "AI poses harder-to-predict risks for insurers in 2027&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONnVCZURENUFNZV9sX1kzbGVCTlFaT05sWFlVX0pHS0VoaU9RSEV5R1Z6UExQNHVHRGRfMW5xVEQwNlFjZlAtYzBGM2txVnRyLXJIUG5rLWRCQU5SQ0VyV1hISGFheUpzMUtyMmNyRkJBdC04ckV3Nkk1Qm1jbHBfNlFjbFNlNTRhaGE5aDV6RWNJS2FyZE9MNWlEcnM4b2FM?oc=5",
-      "date": "2026-12-21T11:10:07+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -209,21 +521,9 @@
       "articleLang": "en"
     },
     {
-      "id": "QcS2sWnNxZfu",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-21T10:22:56+00:00",
-      "source": "BBC Technology",
-      "key": "bbc",
-      "cls": "src-bbc",
-      "flag": "🇬🇧",
-      "articleLang": "en"
-    },
-    {
-      "id": "zD8z1TTOBOyH",
-      "title": "OpenAI halts experiment as agents plan virtual group wedding - dw.com",
-      "summary": "OpenAI halts experiment as agents plan virtual group wedding&nbsp;&nbsp;dw.com",
+      "id": "aYUwLsl9zl1L",
+      "title": "OpenAI halts experiment as agents plan virtual group wedding - DW.com",
+      "summary": "OpenAI halts experiment as agents plan virtual group wedding&nbsp;&nbsp;DW.com",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd0pJekdVXzV2cWlRbUVpWklIZXVjbDBvM3puWDFoRUpJOGVQYWVIcGVDMjNFSjNqVzZoMzFRN3EtXzZJbkk0aWdfWDNIRHR5YWJKR1dPLUxHYlZ6S2VEWmUwRm1JWDNDaXhNRzkyWThsVk9pbGozajE1R0ZQMDFlWE11dEtsUdIBhgFBVV95cUxNMmE3ZlN1a1EyN091U2ZGTmttTmVXUHlydDJ4S2hQeWdyNUFRTzh1bTFHLWdXeEEzZVNxeWFvUHNaNVptWm1qSnJES2h6eEh1NDM5NVRhMS11SnVYQkNhRmZSbldVRm1rMjNLeDhaUGNBNHVXeXhUNzRaeVMtMHg1bDZTWmNtZw?oc=5",
       "date": "2026-12-21T06:13:14+00:00",
       "source": "DW Tech",
@@ -245,30 +545,6 @@
       "articleLang": "en"
     },
     {
-      "id": "A0aIi19bjG+c",
-      "title": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports - Reuters",
-      "summary": "Nscale's data centre for Anthropic suffered partial collapse days before work halt, FT reports&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQczhSY3hya1A5c1o5V2ZNR3RKWDhIbmF1UTZHWkMwVEVpMG9SQVcydXQ1aWxEeWs1bkVGUFlkd1VBdWVPcHh5MWVsSWZaSEpqVkFKNGVrS01GVkVsVHE0VVlTTXE4RUphVTVNVEFXbEE5SXdZb0g2bk9DdE01aGZYWnFDcmo3aUhobHg4VlJUV1FnT09GYzhLY3FKa09OUWJvUnkxbW9CNklIMHFRNnF0RlR0dHdORW9Ya0FBS3p2OFJLdVg2RVE?oc=5",
-      "date": "2026-12-21T05:57:48+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "ilWtmEkixBSh",
-      "title": "OpenAI faces harsher demands from lenders, FT reports - Reuters",
-      "summary": "OpenAI faces harsher demands from lenders, FT reports&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
-      "date": "2026-12-21T04:51:02+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
       "id": "GWXFdCPZW/9X",
       "title": "AIの“PoC止まり”を招く「回答根拠が分からない」「導入効果が読めない」を解消するサービス",
       "summary": "AIの活用をPoCで終わらせず、本番業務に広げたい――。その実現を支援する仕組みとして、SCSKが提供するのが「NebulaShift AI-Ready データ基盤」のAWS版だ。どのような仕組みでAIの業務活用を支えるのか。",
@@ -279,6 +555,18 @@
       "cls": "src-itmedia",
       "flag": "🇯🇵",
       "articleLang": "ja"
+    },
+    {
+      "id": "5PwaJ0QozTFS",
+      "title": "HUFS brings AI to its language education legacy - The Korea Herald",
+      "summary": "HUFS brings AI to its language education legacy&nbsp;&nbsp;The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGZTZrTmhqb3AzMlVXZGh1NmM1VHRkMnhQOERpdWxaSG41eV91bDRMNnR1QW1SR2JnSlFjQ0RFV2lUSGR5RUdWUXR1VXRORl8xRnYweFE1VQ?oc=5",
+      "date": "2026-12-21T02:18:15+00:00",
+      "source": "Korea Herald Tech",
+      "key": "koreaherald",
+      "cls": "src-koreaherald",
+      "flag": "🇰🇷",
+      "articleLang": "en"
     },
     {
       "id": "Emq2Jzn5GDbA",
@@ -341,18 +629,6 @@
       "articleLang": "en"
     },
     {
-      "id": "aIq5Q0Ey54gm",
-      "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
-      "summary": "「Google Workspace」の開発AI統合やOpenAI「GPT-6.3 Astra」「Skydive」の発表、「Microsoft 365 Copilot」の拡張機能など、情シスやIT担当者が押さえるべき12月11?17日のニュースをピックアップ。重要度順に要点を整理する。",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
-      "date": "2026-12-20T22:00:00+00:00",
-      "source": "ITmedia AI+",
-      "key": "itmedia",
-      "cls": "src-itmedia",
-      "flag": "🇯🇵",
-      "articleLang": "ja"
-    },
-    {
       "id": "12K2Rc/Lziwl",
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "summary": "\"If it replaces human creativity, then there's a problem.\"",
@@ -398,6 +674,18 @@
       "key": "guardian",
       "cls": "src-guardian",
       "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "ilWtmEkixBSh",
+      "title": "OpenAI faces harsher demands from lenders, FT reports - Reuters",
+      "summary": "OpenAI faces harsher demands from lenders, FT reports&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
+      "date": "2026-12-20T12:03:00+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -521,18 +809,6 @@
       "articleLang": "en"
     },
     {
-      "id": "5Ri1Kt7NpYmL",
-      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
-      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
-      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-      "date": "2026-12-19T22:32:15+00:00",
-      "source": "ITmedia AI+",
-      "key": "itmedia",
-      "cls": "src-itmedia",
-      "flag": "🇯🇵",
-      "articleLang": "ja"
-    },
-    {
       "id": "lDydJpy4NuY5",
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
@@ -569,9 +845,9 @@
       "articleLang": "en"
     },
     {
-      "id": "/54MKKIgCTIQ",
-      "title": "US retailers pull sex-talking AI kids toys before Christmas shopping season - dw.com",
-      "summary": "US retailers pull sex-talking AI kids toys before Christmas shopping season&nbsp;&nbsp;dw.com",
+      "id": "ArAMfF0LPnze",
+      "title": "US retailers pull sex-talking AI kids toys before Christmas shopping season - DW.com",
+      "summary": "US retailers pull sex-talking AI kids toys before Christmas shopping season&nbsp;&nbsp;DW.com",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTBFdTJmOFMtYXAtMi1vR3FBcFRiWFFSb2xoanRFTDFVa01lTThwMnBmRnRFeFlsVHhmUFBDOS1xTHJpRUdfNWZCQUpsekJvdWxlM1E3VmE5OTY5OENUUFlDZnZlaDJmVTdSRFNIdnQyYnJ3MzRRVXJpRElMNzRFcTVPYTU4U1NkRGtXd0FGbXPSAZABQVVfeXFMTjJ2czRNYUdIVEJZaklJSV9VYldJYW5adUJFMTJWX1BheGR2UEQ3WVNTc2NybWZGZ1ZHMmltY1VCU1ZDb2RRNktGSVNDTkJCMEkxY3FmcmNfSnQyY3JOMEdWaldmdUliUVFhS2hfR1dpcGZUaEE2aFVmVzEySlF3SklXMVk0X3dBejRkbTZ2MTF4?oc=5",
       "date": "2026-12-19T16:47:13+00:00",
       "source": "DW Tech",
@@ -689,16 +965,16 @@
       "articleLang": "en"
     },
     {
-      "id": "uIvYtXRMcUkw",
-      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
-      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "date": "2026-12-19T09:13:57+00:00",
-      "source": "ITmedia AI+",
-      "key": "itmedia",
-      "cls": "src-itmedia",
-      "flag": "🇯🇵",
-      "articleLang": "ja"
+      "id": "Lne50jEO+AlQ",
+      "title": "AI anxiety moves from layoff worries to existential fears - Reuters",
+      "summary": "AI anxiety moves from layoff worries to existential fears&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPU0lnbURHRUVkb0xsczAzN1VPNU93NGZwY3hNYWdVNDZ4NUtfaFRHbjgyNkUwaUl3cHVVbDVxUnJ4aVJhR2tHVkVHVWRYMjhFVldtZmNBZ0NXRUtxQ283dW0yRmdYdTZNelctMS1ET2Fka1ZFREFRb3BvUGdjNHIxT3VvY2hFcU1DeTdpSjBBNHhhX241N1NkbmVFTjRSeEtvbkh6bVpCaHM4MXVxS0RnYXJSX0lldzdLcUx2QmFR?oc=5",
+      "date": "2026-12-19T08:00:00+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
     },
     {
       "id": "y3T8Q1N/egdQ",
@@ -749,71 +1025,11 @@
       "articleLang": "en"
     },
     {
-      "id": "pc6AuVdUrx1A",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "date": "2026-12-18T23:04:08+00:00",
-      "source": "The Verge",
-      "key": "verge",
-      "cls": "src-verge",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "EWUxax4slqUK",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "date": "2026-12-18T22:37:33+00:00",
-      "source": "The Verge",
-      "key": "verge",
-      "cls": "src-verge",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "b1mLlzGgEqOM",
-      "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
-      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
-      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-      "date": "2026-12-18T22:33:36+00:00",
-      "source": "ITmedia AI+",
-      "key": "itmedia",
-      "cls": "src-itmedia",
-      "flag": "🇯🇵",
-      "articleLang": "ja"
-    },
-    {
       "id": "ew6LF30qNwZl",
       "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
       "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
       "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
       "date": "2026-12-18T22:19:44+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "aEBcM/3zCb2n",
-      "title": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices - Reuters",
-      "summary": "OpenAI says its researchers often can't tell what their AI tools decided, even on key choices&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbFlZNE00UFc2SjI1TzlYTjkwMTVFeGJaSlcxZS1NcVNKQllmdDd5UUtOTkxuZk5JX1QwWi1PQ1lodkdwRHdxenhja05NaG5fRVFGSXlCZnk0dC1mZjQ3MWVFMHpucVYyVFZMVDBUdHBENGxuLW83Sjc1UDBGRWNUbnN0Qk1mdUxiXzh4amFFdFRFQXNxRkNtam5QakJNVlZMdThnMFRGTTR0R3dDaHROcU5WMTRCM3lGRDNna19QOUVBRjZqNHc?oc=5",
-      "date": "2026-12-18T21:13:51+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "O2lW9rEzoIz/",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "date": "2026-12-18T20:48:26+00:00",
       "source": "TechCrunch",
       "key": "techcrunch",
       "cls": "src-techcrunch",
@@ -833,54 +1049,6 @@
       "articleLang": "en"
     },
     {
-      "id": "XJ530s/j38Pd",
-      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
-      "summary": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operateI’m resigning from Google DeepMind. We must slow AI development – nowA leading re",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
-      "date": "2026-12-18T19:37:05+00:00",
-      "source": "The Guardian AI",
-      "key": "guardian",
-      "cls": "src-guardian",
-      "flag": "🇬🇧",
-      "articleLang": "en"
-    },
-    {
-      "id": "I2GDP9j9grwd",
-      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress - Reuters",
-      "summary": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5",
-      "date": "2026-12-18T19:10:09+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "iQ3oCs4q0xAv",
-      "title": "Christmas: never as starry as advertised | Brief letters",
-      "summary": "Seasonal advertising | Labour and growth | Towns and bands | A good educationChristmas attractions that don’t match their billing may seem modern (‘Best part was leaving’: AI-hyped Christmas winter wo",
-      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
-      "date": "2026-12-18T17:34:25+00:00",
-      "source": "The Guardian AI",
-      "key": "guardian",
-      "cls": "src-guardian",
-      "flag": "🇬🇧",
-      "articleLang": "en"
-    },
-    {
-      "id": "i8BMAUrimxVQ",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "date": "2026-12-18T16:00:00+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
       "id": "70TC77sBNEpp",
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
       "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
@@ -890,18 +1058,6 @@
       "key": "wired",
       "cls": "src-wired",
       "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "ZRGpcaot0u2X",
-      "title": "Anthropic paid UK staff £1.2m on average last year",
-      "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in t",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
-      "date": "2026-12-18T14:57:29+00:00",
-      "source": "The Guardian AI",
-      "key": "guardian",
-      "cls": "src-guardian",
-      "flag": "🇬🇧",
       "articleLang": "en"
     },
     {
@@ -917,18 +1073,6 @@
       "articleLang": "en"
     },
     {
-      "id": "OuDgMnGqenwy",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "date": "2026-12-18T13:00:03+00:00",
-      "source": "The Verge",
-      "key": "verge",
-      "cls": "src-verge",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
       "id": "gdvkqNmDLM4D",
       "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
       "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, even as its daily user base continues to grow.",
@@ -938,30 +1082,6 @@
       "key": "wired",
       "cls": "src-wired",
       "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "BnMEx0Z/teAS",
-      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
-      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve got all the incentive we need to keep reading.",
-      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "date": "2026-12-18T11:00:00+00:00",
-      "source": "Wired",
-      "key": "wired",
-      "cls": "src-wired",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "4IbXYxljhTg9",
-      "title": "AI boom fuels stronger Dutch economic growth, central bank says - Reuters",
-      "summary": "AI boom fuels stronger Dutch economic growth, central bank says&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1o2M3U4SlI5VTI2MENHcV9ZYkZybWhNRlRRRjJtRTZwT01Ec09NVG9Na1lIU01uRlZFSVl2ak4wckdRend2aXlvY3ZSWnRQWU1YU05tYXB4M0pta0FvTEFxNHgyeWo3bHMxTW5SS1MzUmt0OE1OQkRFUW04VDIyUzRncHdxVVV3Q3ByTU1oRHROa0t2eVdMRU9nY3REenBfdFIyOTNobEp1VlhiNlc1ZnU1X1R0dw?oc=5",
-      "date": "2026-12-18T10:35:36+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -989,16 +1109,16 @@
       "articleLang": "en"
     },
     {
-      "id": "3UHovONv/rzM",
-      "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で",
-      "summary": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
-      "date": "2026-12-18T07:33:20+00:00",
-      "source": "ITmedia AI+",
-      "key": "itmedia",
-      "cls": "src-itmedia",
-      "flag": "🇯🇵",
-      "articleLang": "ja"
+      "id": "AP2iN4AfReHN",
+      "title": "AI talking toys land on US retailers’ naughty list for sex chats, bad advice - South China Morning Post",
+      "summary": "AI talking toys land on US retailers’ naughty list for sex chats, bad advice&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM2VkUmdPQXluX3NWcFNybHB0T284eko2YUJsT255d2ZNbWw3LTRZeGRtcENwc1Nzem1TYm9iMHFlamdpcFhtMVRvcEVEdjZvS3BjbTJEcHo4OFpzOWdUZzh4ajhiV0NzRjI5MmxKT2pWMHB4Nkx4cUZqTy1VLXBxMC1PeGI3UnVhZUNnMFRQbUlkZTdaNVBUZERvdkV3dVh0MnNVWFdKNGl5Q3pQdFY3NHhEYmd4bXUtWmpIcHpNWG5SYUJVT2cxYXQtQWtSSDgxZ2lILWVnNEnSAdgBQVVfeXFMT2gzWjJqN0lreWh0MnZyeF92bURRZjgzcWZoVjhHRU5BYkFTY2g1V2pBNkxTRGdlSjB3amNBMF90czBYVTVsa1ZkQnFJTHllQlk1OUsxeWx2WUZuckdhY29KbWJIYjhIcThCMnF4RFNla0pzcVFUbEFjdVRwSENHcE5OWW5ScE1RamQxeVZQT0ZJVU8ybXNSOXdHRVlBcnY4Y1U4ZWlNSzlIZDVsNFRTQmNPcE0xcjNXdHdWbFdRal94YTRTV0JYcnlZQWs4UTZuYkRCcTVzejdq?oc=5",
+      "date": "2026-12-18T07:42:25+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
+      "articleLang": "en"
     },
     {
       "id": "MxmVSxSD3+9u",
@@ -1073,30 +1193,6 @@
       "articleLang": "en"
     },
     {
-      "id": "4dftgKbEV5QV",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby res",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "date": "2026-12-18T02:01:55+00:00",
-      "source": "The Verge",
-      "key": "verge",
-      "cls": "src-verge",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "k2DUwPjq61gF",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "date": "2026-12-18T01:32:25+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
       "id": "svj9JCbYagsM",
       "title": "Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027 - South China Morning Post",
       "summary": "Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027&nbsp;&nbsp;South China Morning Post",
@@ -1109,63 +1205,15 @@
       "articleLang": "en"
     },
     {
-      "id": "XWmKdA8KH8qX",
-      "title": "Character.AI gets court approval to sell its business for $25 million - Reuters",
-      "summary": "Character.AI gets court approval to sell its business for $25 million&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcG4wcHJfdmZjVnpIMkQyTDJ1RGRCMHFSZGhHelc1U3RWYzBSTTFCUlV5czRJZVpTY0VhVnRXZWtBN20xUzNpQUlzTjE1VnZjb05qZkhCeE9MYk5Oa2wwVUpLS0kydmFINDhPVkNILUZ6QmJMOUZoajNFa3dINk54dDM3WElCcl9nbndjTEN2Uy03di0xLVJNajlZTm9LWmlINVV6aUwxM2FzenFob2xCcmFtSQ?oc=5",
-      "date": "2026-12-17T23:04:58+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "d1bCPVznvzgM",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "date": "2026-12-17T22:16:36+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "Uu53IZP+YlN1",
-      "title": "NEWSLETTER: AI in 2026: Five surprises that defined the year - Reuters",
-      "summary": "NEWSLETTER: AI in 2026: Five surprises that defined the year&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVnVLekdSRzIyV3k2eUJLMVplUjZYZU1tZGRsNVNiNXpjSE1LeVk4YzhtNHRHSFRvVV90X2RmN0xzWTFycWxjdFRycE9zdWN6cHl5VzlJMTdQcHBWaFhjNXJNZFUxWUJvTllFd1I0dTZJNmhpVWgwUkMtX0liclRBbXVXN3NvdUhndUJiaGMyYjRvMkZpQkZPZTBYcjlfeTZ6ZkliUEVYeTQ2eGM3RS12OQ?oc=5",
-      "date": "2026-12-17T18:30:00+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "aUo+2ISA1l6u",
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "date": "2026-12-17T18:29:37+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "eB7HNvJyFJuv",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "date": "2026-12-17T18:09:35+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
+      "id": "RsqnmyDS0V/r",
+      "title": "Macroscope | Is Asia heading for an AI-induced financial crisis in 2027? - South China Morning Post",
+      "summary": "Macroscope | Is Asia heading for an AI-induced financial crisis in 2027?&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVDRuXzRJcTZhQWQ1NUJtSVVrT0hncC1rRG5yTHRicDgtVmtES0p1MzY4Y0NTcVdId3JiRDladVNpWkE4RUQ5Yzd6NGUzcjF0eEN3TUZTclNTejVzWHNEdGZ3azhnOS1laVQ2eW1kNVJFV2k4UmMyQlQzRkdUVkNoczJVdzF5VlphNXJlel9lN3lZV0NEakFxN1U4U3l4OUlOb3d0bkt30gGmAUFVX3lxTE1pM3BQSXRuN1MteDVMUjNENGhBSFhkemRVOC1fSGtNUWtWQlJhNTV2RTJ2RzIxMTRabktYMlRWTlZ1aUt5LTJuNnJvdEZFNFhwUkdnMGllMTFnZEM2ZnpReml1cWJXTkFfdEpvdkRLdmthT296UGYzZzNkRTNFZzV6VkhXR2NUM09TYUVIQ2otLW5qeGU2RGN6ZmlQUC1lLUFwTFJwb3c?oc=5",
+      "date": "2026-12-17T21:30:09+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -1229,18 +1277,6 @@
       "articleLang": "en"
     },
     {
-      "id": "wElMCVJnMwT/",
-      "title": "Hong Kong gathers views on ads and AI for broadcasters to ease burdens - South China Morning Post",
-      "summary": "Hong Kong gathers views on ads and AI for broadcasters to ease burdens&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeWd4YUoxRnVkbHlldm5yX2FjcUd6ejcycW4yQmNYa1ZBXzFHcjFnaG16UHRLanJDRksyVEtvSkZzQmNsUXZNTTd1cjJ2SDFRZThTbGNEWnFKZE9Ja3VISTFGdkVrMF9Xc0VCWEJsM3J3YTlQdldLYy11ZnA4dU11cFdKejFsMVo2S0JWQmZKQjJRVmZsZ2xadkNNQ0xnNXh4SjhBV1ZQOHExRTM2X2trX1VZbGxOWDV4VEFJT09XUjdESVVpY1Zjdzd30gHKAUFVX3lxTE5vdmpaeDhxQl9VamE2YlU2M2lWb2hHdkZFSEJKaVpZU2ctY1lwV25BTUtOUzN3aVZzczdxVE5PajJtLWJHM2wwdFNVVlhVMVlnaGJDS09JcGVpTWpuMGQ1cFhyWG1GWGN2OS11ajRUcWZUVkwwTjJWTlhVci1QdW15WmhKUkJDcTVDRkR5Z0JyNDBMZ0JCU3FMekF4dFgzOERzbXZwSWRnU3ZzNmdZbTl3X0VOY3R3N254T0Z4R3pKczBqODNHY1JiU0E?oc=5",
-      "date": "2026-12-17T11:20:15+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
       "id": "Q+rPN3tUpJSg",
       "title": "Why is the world so worried about China’s control of rare earths?",
       "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysp",
@@ -1289,11 +1325,11 @@
       "articleLang": "en"
     },
     {
-      "id": "49b07wl+HZ52",
-      "title": "AI drives office demand in China’s tech hubs – in certain districts - South China Morning Post",
-      "summary": "AI drives office demand in China’s tech hubs – in certain districts&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVENQLUplSDlwSUI2TF9hSVZ2WjJuQXVJYlNCOHUtbF9IMFg0VlNKbDMxYnlqdGhwcFpjNHh5QkdBQXVTbEdDaVloYnpaUVljejFtMS02MFhqQkFmOUVMNU1MckpZbFROZVlBanV6b0cwRk5XUVB3aTR2MG1CeXllVUxYdFc0dkFiLWtjc2VfOGRmSE40SEJZYjEyMmdtazlQX0cwQmVseXl1RDJ6OFHSAa4BQVVfeXFMUFQ5QW1MQXZOSFRST3JPWDZpclMtQmE1MkxISTdVV1QwZHRWR0R3LUxpUEU3TE96UndmeFlPZlMzZUw1dzVWMGY0b2F5NzUxT1dwSVlpZFppSGhkUVZSN21ab0l0TjRINHY1dHFNeGVKWDA5UUdnUk1oTFBqYnBIeVNvWGh0VmhWSDUtcnZTbm1VWnMzb24zaTViTTg5RzF4YzJ0UjgwZmhPMXBGVkdB?oc=5",
-      "date": "2026-12-17T05:00:21+00:00",
+      "id": "rMNOIvhIRyjP",
+      "title": "Hong Kong’s AI push risks kicking away young people’s career ladder - South China Morning Post",
+      "summary": "Hong Kong’s AI push risks kicking away young people’s career ladder&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNkNuVW8wOHphVDNZOVBSaTRvM2lTYk0tbldwcVRZcnpFZTBBbi1ieXdPd0JCaWFBZjJjQkYwUjB2Y21XU3VOcHRQSmpka2ZId2lXWDBndlhUZzIzUFBCVHN5TWU1QWtEY2gwZjllVTZvU0FTT245b0s2R3A0Y3cwVzFCc2gtXzVQWk1EY0luY2R0aGFLeERLTWdHeFY0ai1SenN1eGxjTHAxdlloeHUyblNwRG5jZ05nUHfSAboBQVVfeXFMTnhsZDhLbG5MRkN3aF8yUXdoNDY5ekJYVjR6Sl9VaDBMUVR6bXc4MGpxRGp5WWx5NVJXNW15NWdEZk5GQ1poMjI0RWJLa1lkR3dKaFI4U3lYMVF4bkFmZ1B6SjJ4aFN5VmNVVzJiMmpTbGdlLWF5UkJvME91X1ROUk9BSkxKVzdHNFo4WTdDN0p4bGJJUzhoVkpyd0tqTzhNRzdGMFBOcTh3dzBXRGJIcjB6bE4zeThPVmN3?oc=5",
+      "date": "2026-12-17T03:30:06+00:00",
       "source": "SCMP",
       "key": "scmp",
       "cls": "src-scmp",
@@ -1337,18 +1373,6 @@
       "articleLang": "en"
     },
     {
-      "id": "mYR3KFzqdVez",
-      "title": "What does Trump's new power over the Copyright Office mean for AI? - Reuters",
-      "summary": "What does Trump's new power over the Copyright Office mean for AI?&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3JqbVBCZWlxLUlVcm9iMjZqaV82dXZ3ZlRKRUVzZzdueHpnQnpTWldsanltWklKRGVLNktTQ1pkTVl0UHQzN3lLVGVSc214emc2UzhTNlR0Q1BlTGxKQUFhbjg1RjhyWVVJU3lkWGwzcXJxb2dtc212SmlUa0xTRlF2TFFUOGg1TW9TcUd3UHBWLTRGakt4bVByZFh0NFNrMVBFdnN5NW5jVUhQbWc?oc=5",
-      "date": "2026-12-16T20:44:26+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
       "id": "W2PgR9pFZx5r",
       "title": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech - Reuters",
       "summary": "Ramp's valuation soars to $78 billion as investors bet big on AI fintech&nbsp;&nbsp;Reuters",
@@ -1373,30 +1397,6 @@
       "articleLang": "en"
     },
     {
-      "id": "SfMGB8fT808o",
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confir",
-      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-      "date": "2026-12-16T14:10:00+00:00",
-      "source": "MIT Tech Review",
-      "key": "mit",
-      "cls": "src-mit",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "/2gw0mycelN9",
-      "title": "ByteDance CEO: AI short dramas aren’t eating all our compute - South China Morning Post",
-      "summary": "ByteDance CEO: AI short dramas aren’t eating all our compute&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMXN3eVJzX0NBWGxpSkU5eEhPZ0plYzlPZl9FZGNtS053X2Q0eU5Kb2paRWhZRE9jWEFyTHRsNW82UFhuWU03WjYxdTU3eEF4NG9vMElFSVNWcFgxcjkyRWh1RnBibDVtVmZ5RndOcV9FRDFNU3d2MTMzWjExaWNqRmlnWmwtczF4cjM1NVpManVFSl9sRGJ4OTRTZTN5ZFl2bzN6YkR2OS1XQ3FWaGZTWTFYZnrSAbQBQVVfeXFMTXpkemZvVDlmZkZYajFEXzhDNHNXa0lsYUtISkJLWmVUOWNTc0JnZ0h6QW92Q01lRUtVV1IwQ0ZMcGktT3NjOTBlZUZvSFBNa19FTl8tbWxHT1QzUHAtY0kzLXJWZGpfXzNrNkVrcFlIMVFUR0w5bC1VY0FmcXlzSnpDc0tzb0YxZE9XT3FJOEpkbC1KTEdkR2xxUk1MZDZBQ29oTTNZY2l0RjZNUGtlSnZWS2NL?oc=5",
-      "date": "2026-12-16T13:30:06+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
       "id": "BwhuWar17YKp",
       "title": "China’s AI investment surges 333%, overtaking finance as top capital magnet - South China Morning Post",
       "summary": "China’s AI investment surges 333%, overtaking finance as top capital magnet&nbsp;&nbsp;South China Morning Post",
@@ -1406,18 +1406,6 @@
       "key": "scmp",
       "cls": "src-scmp",
       "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
-      "id": "6aJmnVpUleOc",
-      "title": "Australia's hacking crisis a sign of AI future to come - France 24",
-      "summary": "Australia's hacking crisis a sign of AI future to come&nbsp;&nbsp;France 24",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNenpycFcxaGlfZlpwTkViLUVNSVVzdUM1RjZ4d1FFTXozYllQR3VoZm1vZFpFQU1FaVpWNVowWnNDV256S0xYUElSMmpCZzBFcXBtd01qVUtUVVlUNjVKT3lHb1h5ZHgyN0hHb3lsODdnMHJUT1pBTjdLWHBHS1hMM2huMGZzUVpnRE9kWjFtSGNqRnB3QnE4UDBETTNjSVRKVWhr?oc=5",
-      "date": "2026-12-16T06:37:28+00:00",
-      "source": "France24 Tech",
-      "key": "france24",
-      "cls": "src-france24",
-      "flag": "🇫🇷",
       "articleLang": "en"
     },
     {
@@ -1466,18 +1454,6 @@
       "key": "france24",
       "cls": "src-france24",
       "flag": "🇫🇷",
-      "articleLang": "en"
-    },
-    {
-      "id": "ldSWe30C2GcV",
-      "title": "Xi offers to work with other G20 countries to improve global AI safeguards - South China Morning Post",
-      "summary": "Xi offers to work with other G20 countries to improve global AI safeguards&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNW9yWFhSSVQtbUVON2VaeGxKdkdUT0puRUNmNDNKNkVvMjVoemJBRXpBNUNZckxIZkZiNUFaUzAtbXFtUVc4Z3lLNENjZ2Z6aTRYX2drM3J0U0JNUEYtdlEzbXlLRGQ4dVhObTBkc1BwQTJuVFRSenpQX0NhdGN3bUt0cjA2eExHM19wNFhSbVF4VFlnZV9lVWQta3J2dVg3d0c5YkhCbHZVaFVhbzgwTWdQajhseUt6S3ZmNmNRc0pBb2R0M3RVWtIByAFBVV95cUxPTFpKbGozdm5MODVfelpuZlV5RFpKMTdaRmszMkg4dkhIbTMwT2xxdUE1RXZSdkRhOWlOUU9nRk9zVW9lWGpSSTJnODg0TWZHMTNDUmdHZjRnWGszbkdnVDM0ZGM3VGlTQ29YNUNJNmcxd1h6MENOREdtelRCZU9obFpBMWVXTWhYMGFlOUwxcnBQSi1MeThvU0ZBTmY1dDlfeVBKVlBPOHZhSGNiT0dPOUpRUlJ4N2luSXRXVkpGWjZHdnRlRGM3bA?oc=5",
-      "date": "2026-12-15T23:14:19+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
@@ -1553,18 +1529,6 @@
       "articleLang": "en"
     },
     {
-      "id": "nyEgmv6SQDbq",
-      "title": "[Exclusive] SK Telecom's AI blocks Korean query on SK chief’s divorce, answers English prompt - The Korea Herald",
-      "summary": "[Exclusive] SK Telecom's AI blocks Korean query on SK chief’s divorce, answers English prompt&nbsp;&nbsp;The Korea Herald",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ia1cxZEViTVctRXBuQXFQUDZRR2NjRlotN1NQZFdzYmZncFBvMS1rYVN5cG4zVmZCLThmUExvNUJfQ2dkdDJTTzQzTWMtOV9MVnRuYkNNcw?oc=5",
-      "date": "2026-12-15T04:58:17+00:00",
-      "source": "Korea Herald Tech",
-      "key": "koreaherald",
-      "cls": "src-koreaherald",
-      "flag": "🇰🇷",
-      "articleLang": "en"
-    },
-    {
       "id": "j5NQz3xB2QDN",
       "title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner - France 24",
       "summary": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner&nbsp;&nbsp;France 24",
@@ -1598,18 +1562,6 @@
       "key": "koreaherald",
       "cls": "src-koreaherald",
       "flag": "🇰🇷",
-      "articleLang": "en"
-    },
-    {
-      "id": "fokPZ9GkaZui",
-      "title": "Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories - Truth or Fake - France 24",
-      "summary": "Notre-Dame's 'satanic' windows: AI and Russian propaganda fuel conspiracy theories - Truth or Fake&nbsp;&nbsp;France 24",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQc21KVkVzZ0pyX0NlYjlmT3B6aGFpeUl0NXBGUUZHc2ZpRERVaVRCUUNrNm42TVNXRjRSUjlhMndQOUF4NXN3UndiT3RpOGFIQkpBQzVPRUVSS2NwN2hqOW1qeU1jRVRsS2E4bHZ5Q1EzcWFRWE5mX2o2RzdHdmtwR2hRZnZKbEZQaUc0N2JUVDdETzF0MHh5RUFoeFA1eU1KeUxBaExfUTg5WnV5eC1oNm92OGdpa0ljUG9VVVNnNTRnYXgyak9yRmNOQQ?oc=5",
-      "date": "2026-12-14T20:39:43+00:00",
-      "source": "France24 Tech",
-      "key": "france24",
-      "cls": "src-france24",
-      "flag": "🇫🇷",
       "articleLang": "en"
     }
   ]
