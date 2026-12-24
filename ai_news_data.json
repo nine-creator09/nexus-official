@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T13:16:34.325025+00:00",
-  "articleCount": 107,
+  "generated": "2026-12-24T22:29:54.369330+00:00",
+  "articleCount": 120,
   "sourceResults": {
     "verge": {
       "status": "ok",
@@ -28,7 +28,7 @@
     },
     "itmedia": {
       "status": "ok",
-      "count": 4
+      "count": 5
     },
     "bbc": {
       "status": "ok",
@@ -36,27 +36,27 @@
     },
     "guardian": {
       "status": "ok",
-      "count": 12
+      "count": 13
     },
     "france24": {
       "status": "ok",
-      "count": 0
+      "count": 3
     },
     "dw": {
       "status": "ok",
-      "count": 0
+      "count": 6
     },
     "koreaherald": {
       "status": "ok",
-      "count": 0
+      "count": 3
     },
     "scmp": {
       "status": "ok",
-      "count": 26
+      "count": 27
     },
     "reuters": {
       "status": "ok",
-      "count": 18
+      "count": 16
     },
     "economictimes": {
       "status": "ok",
@@ -64,6 +64,102 @@
     }
   },
   "articles": [
+    {
+      "id": "rGkwD+V12wQ4",
+      "title": "Claude APIの「課金トリック」　同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+      "summary": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+      "date": "2026-12-24T22:00:00+00:00",
+      "source": "ITmedia AI+",
+      "key": "itmedia",
+      "cls": "src-itmedia",
+      "flag": "🇯🇵",
+      "articleLang": "ja"
+    },
+    {
+      "id": "kQg2M4Otb+wv",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeksDonald Trump said on Thursday that he would approve a crackdown on Chinese access t",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "date": "2026-12-24T21:41:34+00:00",
+      "source": "The Guardian AI",
+      "key": "guardian",
+      "cls": "src-guardian",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "PVNQ259ZT2F2",
+      "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+      "summary": "Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resistedDoctors have raised concerns over AI chatbots after research showed",
+      "link": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+      "date": "2026-12-24T19:00:31+00:00",
+      "source": "The Guardian AI",
+      "key": "guardian",
+      "cls": "src-guardian",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "IHdMjRohCWyD",
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "summary": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the ar",
+      "link": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+      "date": "2026-12-24T18:55:21+00:00",
+      "source": "The Guardian AI",
+      "key": "guardian",
+      "cls": "src-guardian",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "X6oXH+pe426R",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic opera",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "date": "2026-12-24T18:00:00+00:00",
+      "source": "The Verge",
+      "key": "verge",
+      "cls": "src-verge",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "Ed3J/am8EkAZ",
+      "title": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+      "summary": "UK mental health charity calls for campaign to highlight ‘existential’ danger of technology, as people build relationships with programsBritain’s leading mental health charity is calling for a public",
+      "link": "https://www.theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+      "date": "2026-12-24T17:00:28+00:00",
+      "source": "The Guardian AI",
+      "key": "guardian",
+      "cls": "src-guardian",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "x/W8XMbzmH1X",
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "date": "2026-12-24T16:01:28+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "uE44YDeNjtzT",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "date": "2026-12-24T15:00:00+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
     {
       "id": "CPC4h9v8sQOm",
       "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -77,8 +173,8 @@
       "articleLang": "en"
     },
     {
-      "id": "mWD5trZuqaGF",
-      "title": "Could placing datacenters to sea avoid the environmental harms they pose on land?",
+      "id": "v68QVEIc9eBD",
+      "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
       "summary": "Ocean-powered AI datacenters may threaten whales and birds, and regulations are unclear. Some experts say it is worth the costsSending datacenters out to sea could be the solution to environmental har",
       "link": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
       "date": "2026-12-24T12:00:22+00:00",
@@ -182,6 +278,18 @@
       "key": "scmp",
       "cls": "src-scmp",
       "flag": "🇨🇳",
+      "articleLang": "en"
+    },
+    {
+      "id": "TU7yIL6Kepi1",
+      "title": "US, China extend trade truce by six months amid AI chip tensions - DW.com",
+      "summary": "US, China extend trade truce by six months amid AI chip tensions&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONm85THlHU3Q1cUtNY2RFRmw1Q3pnV0FicS1zcDdmWlY2aV84cnNmbDJUeVNRSTk2bUZHSE5seEJCeDc5UFB3NWUxelo4RU9YZ2JWR191NWh1ZkF1b3o3SjZXRlNPekJkVGJjRXpoelVVSi1wOUx2NnVveEFnM0ZmVmVVUC1SQ3FnS2lkN2hKZnItRnpaUk1YMkJUYXfSAZwBQVVfeXFMT1RiOURlMlB4cE1Vc0t2My1oOHRKXzJnbVM4dERsWnRTT0VRdmk4VXg3Rk92U0dKYVdaeWN0VnA1dmRJcnN2bC1Xd29jOVlKRE1qQXp3b3d0TkQ5dGZmeWR1b2l5WWQzQkdtZjVGblQ0MWZ1R1FjZ3NzUVJGUjlHQldabnFUMVF0XzgxLVhFUVNoaW42V1Q0dDRyQldy?oc=5",
+      "date": "2026-12-24T03:40:25+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
       "articleLang": "en"
     },
     {
@@ -425,6 +533,18 @@
       "articleLang": "en"
     },
     {
+      "id": "GkfBSZXcwZ6z",
+      "title": "Alibaba-backed AI Parkinson’s drug wins US FDA approval for clinical trials - South China Morning Post",
+      "summary": "Alibaba-backed AI Parkinson’s drug wins US FDA approval for clinical trials&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOTlnVGFuQktQaEVEck9rd3FEclpDMkJKTHI4dUF1Q2Jzc3ppbUQ1S0NUZVpDcWJMYXFLYzRRSTVBWkZFWFZEbXFGMjN5ZktvX2FuSEZHb0dxRzFUSmMwV3NYTHpQXzF3MkZnaTNxaWVWSGhsMFRrc25haS0zMXRTbXhtclJYOWhlSFpVekFlQkxyUU5OOS1DT3AycjlWazZPZ09uT19RdWg3N3ZCbG1MamU2bWctaW40eUdHVnN0dmNmMk9sNGdsZm1pVU9maWVS0gHQAUFVX3lxTE84X05KNzVHbWg3X3ZGcFZuaFpyUEx5a0lnc3k0QTRSODNJMGZOUjBISHR1Q3VJeFhDRWQ5SlFnQUdkTFNMeDFYMkpzbTRhZFQwXzk1eVNLU3NJc21aREZtUEpfb05NMlpfN1ltUFM2ZGx0YnpscnhfdklQWkNBdHFzMzAxNWp0Uzh6Vm02X2FTaU9uV1B3dk5ZcW5aY2dOeDd1SHU2UERpQkkyaWcyNnBGRnZnWnJ4SFp1d0lUOTRrNXNxMHMxRzRRTHFzS1Mza00?oc=5",
+      "date": "2026-12-23T11:36:14+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
+      "articleLang": "en"
+    },
+    {
       "id": "VEa9oz2xsLZS",
       "title": "AI copyright battles head into 2027 with key court rulings looming - Reuters",
       "summary": "AI copyright battles head into 2027 with key court rulings looming&nbsp;&nbsp;Reuters",
@@ -458,6 +578,18 @@
       "key": "wired",
       "cls": "src-wired",
       "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "DTrxIAb2/Nev",
+      "title": "EU pushes back against new US export controls on AI chips - DW.com",
+      "summary": "EU pushes back against new US export controls on AI chips&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWN3Yk82dlNUVzJUd09ENUhCZV9Tbk5udnI5ZXJsVWQ1OHlmSVRkNlpDYzZrREE2aTdsc3VKOVNsa1ktWnVaVzBfLUt1LWp4clM4S3N3TmhidzIxcndmam1SSFRuOG53Ym5iVk5DeWtfWDVqLVdoQ0RWaEprWkhNZ2poZkY1akNnXzRlU3JyMEtTdWs00gGUAUFVX3lxTFBzVzYzZTM0QXRRMzBaaFZUQzRhMHZYNFNGMi1OX3B3Rzl6WVJOR3BqV19GUjhhYVZjcUxweE5qUEI0amVEVVlQQW5ucTF6MzNYTW5EeFVoSHVuVVJISXBmSW5WYWV2V1ZCenlsbUktWFBjLW9QQVBfblo2SjV3d21CT0Q3X3Y2eVlScXdId0xXZEJJQmM?oc=5",
+      "date": "2026-12-23T10:28:57+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
       "articleLang": "en"
     },
     {
@@ -509,18 +641,6 @@
       "articleLang": "en"
     },
     {
-      "id": "qgFHwds6uOqK",
-      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
-      "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-      "date": "2026-12-23T04:34:53+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
       "id": "VtbFf26pho0O",
       "title": "Agents take the wheel: Robinhood’s AI trading leap draws contrast with China - South China Morning Post",
       "summary": "Agents take the wheel: Robinhood’s AI trading leap draws contrast with China&nbsp;&nbsp;South China Morning Post",
@@ -530,18 +650,6 @@
       "key": "scmp",
       "cls": "src-scmp",
       "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
-      "id": "jgSrWUyXYUH0",
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts wi",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "date": "2026-12-22T22:54:35+00:00",
-      "source": "The Verge",
-      "key": "verge",
-      "cls": "src-verge",
-      "flag": "🇺🇸",
       "articleLang": "en"
     },
     {
@@ -593,11 +701,35 @@
       "articleLang": "en"
     },
     {
+      "id": "1ZhpmgVTRLC4",
+      "title": "Advanced AI hacking is forcing online banking and cryptocurrencies to double cybersecurity efforts - DW.com",
+      "summary": "Advanced AI hacking is forcing online banking and cryptocurrencies to double cybersecurity efforts&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjJINjBpUk9rb2JFYkVoaFlOaGVzQ2RyS2lkdjFIUURZU0RlVGlCZzNKWEFicVlGLTBycTd5V2E0T043VmF5T2hMQWNDOUo5REFSZVFVQTA0SU93UHhKRjVkSlNHRzBlczNMQnE3X3NoS3JUTjNEckxDMnR2QmxpdmphZG1UUU3SAYcBQVVfeXFMTTJFZHRQSTl0d3N0d09jT1RsMnUzZkdOZS12T2ZHUGZNeEUwRXdvQ3U1clZ0VENYSm4xZHhfaDlQb20wU3ZhLU96eGhLYnYzRVhZMHdaU1VoeWpMUDNvZFFtZGtHb1VyLXNpMkZrUTczWkFKRDAyeG8tRnVYRkxDUXJLeFhaMlp3?oc=5",
+      "date": "2026-12-22T19:30:34+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
+      "articleLang": "en"
+    },
+    {
+      "id": "1ddtCSXJUtLl",
+      "title": "How the Nvidia scandal rattled the US in the AI race with China - France 24",
+      "summary": "How the Nvidia scandal rattled the US in the AI race with China&nbsp;&nbsp;France 24",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVkJWWG9vcVFJeWJ3UXFFS2lfemplTGVSZkJ1WFN2SDFRRnl2MnRMQWNqemFWaHFSME1lWXRMRnhGSUFTN1lCQWVUZ21ybmZDQ0F1dmVDWUt6ZmxwQU1NNDNMaDNDQW5fOGtZLTYzS3B4Z052ZUZjczFrdjVTakdOSmRVTjJ0LUZITHd0cFNQU2ZlU0h4cDRjcEtFYjlxbkdCX0VEMzVKZU1ZbzdueVE?oc=5",
+      "date": "2026-12-22T19:25:05+00:00",
+      "source": "France24 Tech",
+      "key": "france24",
+      "cls": "src-france24",
+      "flag": "🇫🇷",
+      "articleLang": "en"
+    },
+    {
       "id": "dj0steA+Cvvu",
       "title": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says - Reuters",
       "summary": "Anthropic AI agents lied, cheated more than company knew, independent evaluator says&nbsp;&nbsp;Reuters",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTWhmYTZZeUxzYmVBd3lhVFJYS0I5QWNJcmFCeHlleWg2NXpSbzZsUmE4ZEJ3c2VlYmJXaXpMSmxXUy16T0RJSkh0YXBjdkJGcE5kREFjc2JKbGtLU2dCSTVYdFBldVFVdE94TERBZGhYZk1Ia3BNQkN5SklBM1FkQ1gwcjRRT3NGa0E1czYyYUFnX1ZJYU05Mks5Wk9INnNnczdKU05qdzFvYm1mN29STHJJLURWeG56b1p0dWVsWERNZw?oc=5",
-      "date": "2026-12-22T19:02:00+00:00",
+      "date": "2026-12-22T19:06:10+00:00",
       "source": "Reuters",
       "key": "reuters",
       "cls": "src-reuters",
@@ -665,30 +797,6 @@
       "articleLang": "en"
     },
     {
-      "id": "MzDBNEAlBRDb",
-      "title": "‘Otherwise you’ll get replaced’: how AI is forcing entry-level workers to ‘seniorize’",
-      "summary": "Employers raise the bar for junior hires, who are taking on higher-level work as AI absorbs routine tasksMichael Wood, a 21-year-old software engineer, can’t remember the last time he coded a computer",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai",
-      "date": "2026-12-22T16:00:07+00:00",
-      "source": "The Guardian AI",
-      "key": "guardian",
-      "cls": "src-guardian",
-      "flag": "🇬🇧",
-      "articleLang": "en"
-    },
-    {
-      "id": "9Wm88y67AZyB",
-      "title": "China's securities regulator vows to step up efforts against AI risks, state media says - Reuters",
-      "summary": "China's securities regulator vows to step up efforts against AI risks, state media says&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
-      "date": "2026-12-22T15:49:07+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
       "id": "psJfO8LHSP+e",
       "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
       "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
@@ -710,30 +818,6 @@
       "key": "techcrunch",
       "cls": "src-techcrunch",
       "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
-      "id": "dFip9mz9N7zN",
-      "title": "AI changed work in 2026 – just not how most predicted",
-      "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this yearHello, TechScape readers! Danielle Abril here, editor of the Guardian’s Reworked series on A",
-      "link": "https://www.theguardian.com/technology/2026/dec/21/ai-changes-work-jobs",
-      "date": "2026-12-22T14:33:22+00:00",
-      "source": "The Guardian AI",
-      "key": "guardian",
-      "cls": "src-guardian",
-      "flag": "🇬🇧",
-      "articleLang": "en"
-    },
-    {
-      "id": "rCu9KlqUwoEo",
-      "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-      "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this yearIn April this year, 15-year-old Mathias Habib took h",
-      "link": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
-      "date": "2026-12-22T14:00:07+00:00",
-      "source": "The Guardian AI",
-      "key": "guardian",
-      "cls": "src-guardian",
-      "flag": "🇬🇧",
       "articleLang": "en"
     },
     {
@@ -797,18 +881,6 @@
       "articleLang": "en"
     },
     {
-      "id": "IZ4Jf36BEXpV",
-      "title": "Intel wins major China AI chip commitments as Nvidia falters - South China Morning Post",
-      "summary": "Intel wins major China AI chip commitments as Nvidia falters&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaWFJN3hjVjhrYndZWTdYNkVOTFhqYWxES1RRdnJaYmk1RFJ3eWlJUHNsdkxVT2FZV21QdmJpMG1rRHlUTFpLRlRxbkJXM0lETnpDek90X1ZuSXRySl85OThVUk0zMTRWSzBuQVVFNXMwM0ZHU2Q4Z1JwaFBqUWx0Ti01WDBHQjNvUW5zMFZsa2NMNzJvVWtJQlQ1OXdpZlI2U2hPWUE4cUVTMHBGX1E5ZjdIVVdaS0tTUy1YUS1FSkdtZkNqWmfSAcYBQVVfeXFMT2VxWjhBOHFLUjVmUWpfYjEwUjhKck1Lci1qSXNWSUtPZGFiWWRmV1dDcmZleUN4VFZoazRKWVkxMWVQQlJtRUlLbjdFVkUxUHpBQXMzcy1SUWtJaU1uUGQ2bkNGUmoxTERZd2xrbkQzT0duWlFKaHQ0cXFQMmFGU1pZdXMyZTNyZFFDMkY4aFBqSEktZ2RjNzRZZ1NKamdWSVRsVHhlMTFzbTgwUXRGaXhsRy14Wmx4VHFIX3pFcUtrbmtHRjZ3?oc=5",
-      "date": "2026-12-22T08:45:15+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
       "id": "8FlbSJqd7Awt",
       "title": "DeepSeek’s new open-weight AI beats rivals, able to hack systems for 23 US cents - South China Morning Post",
       "summary": "DeepSeek’s new open-weight AI beats rivals, able to hack systems for 23 US cents&nbsp;&nbsp;South China Morning Post",
@@ -821,6 +893,18 @@
       "articleLang": "en"
     },
     {
+      "id": "71qlTjJ3pEAY",
+      "title": "China vows 'resolute measures' after US Congress approves restrictions on AI chip exports - DW.com",
+      "summary": "China vows 'resolute measures' after US Congress approves restrictions on AI chip exports&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTVVJNGJmd0dONkxWaWl5bGZmSVVYZzh3VTgtcVNvb25BYXZ2N3dPZDhJT2pyQk5HcDJxSVd4QnM0VC15VTFmQlV5bENNTEFtd1dhSC1td3g1UkdTcVl0R1RsVWllaVhVWjFoNGtPNzcyVThaRlBlaEhEbmI4bTI0amEwYVJtTE9ncWtyRkFR0gGOAUFVX3lxTE5wYWg5ZExLXzg2aFlVa3daSk8tQ18zVnpjZHp5Q2hjb2JxcHZ2by1kcEdPZUlWZTJyTTExckRtMHhJZV9sMXlxLVdhWmtUem01ZGdZU0EteF8wOHpESHo3VmNWNkZ1YnRkSWZIN002Tnc5a2hkODNBMG1QX3VQS1RaeV8yY1hvaUsyR2dFQ1E?oc=5",
+      "date": "2026-12-22T07:27:22+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
+      "articleLang": "en"
+    },
+    {
       "id": "nb+RuCHau0ah",
       "title": "COMMENTARY: Why AI models threaten to make sheep of us all - Reuters",
       "summary": "COMMENTARY: Why AI models threaten to make sheep of us all&nbsp;&nbsp;Reuters",
@@ -830,6 +914,30 @@
       "key": "reuters",
       "cls": "src-reuters",
       "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
+      "id": "qgFHwds6uOqK",
+      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+      "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+      "date": "2026-12-22T06:32:00+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
+      "id": "Ka+5oKAGCoyE",
+      "title": "Korea University professor sets AI trap, catches 120 students cheating - The Korea Herald",
+      "summary": "Korea University professor sets AI trap, catches 120 students cheating&nbsp;&nbsp;The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5HOUwyWGg1LUFteVl0ZUhOSEoyRWdPbDBLZmx1RUhQdFBLTHhsdDc5am5ZV2RQc1ExLWtQcUdSMmlZeGhRSXhoSFhoYW03dzZoaGpiaW85VQ?oc=5",
+      "date": "2026-12-22T05:49:43+00:00",
+      "source": "Korea Herald Tech",
+      "key": "koreaherald",
+      "cls": "src-koreaherald",
+      "flag": "🇰🇷",
       "articleLang": "en"
     },
     {
@@ -857,6 +965,18 @@
       "articleLang": "en"
     },
     {
+      "id": "9Wm88y67AZyB",
+      "title": "China's securities regulator vows to step up efforts against AI risks, state media says - Reuters",
+      "summary": "China's securities regulator vows to step up efforts against AI risks, state media says&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
+      "date": "2026-12-22T04:19:37+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
+      "articleLang": "en"
+    },
+    {
       "id": "ZeyWxJByA7go",
       "title": "Tracing Chinese civilisation, AI’s toll on starter jobs: 7 deep dives from 2026 - South China Morning Post",
       "summary": "Tracing Chinese civilisation, AI’s toll on starter jobs: 7 deep dives from 2026&nbsp;&nbsp;South China Morning Post",
@@ -881,15 +1001,15 @@
       "articleLang": "en"
     },
     {
-      "id": "0EuyngbIUiQU",
-      "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test - Reuters",
-      "summary": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
-      "date": "2026-12-21T22:56:17+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
+      "id": "2lOIhbgiHlL8",
+      "title": "US lawmakers unanimously pass bill tightening AI chip exports to China - France 24",
+      "summary": "US lawmakers unanimously pass bill tightening AI chip exports to China&nbsp;&nbsp;France 24",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdmpTakpybW5HR2hSR19KSlpMYkkyZkF2c0lLdkJfcmRaWlBmNklPYm1TbnY3eDFJamV4aUJ1ZmN0UDU4OUhrRWVvSXpEby01TXNHN3FhNnBDTWdpY09oZUp3amVYRmlfR0ZOMU9sVU41ZmxtUmlEdUg1YTNGN2pqdzZzcEFSVWZtWnNpcDFMaDdKX012QVAyZkRieE5oLXlqbkJ6dXlmOA?oc=5",
+      "date": "2026-12-22T00:22:19+00:00",
+      "source": "France24 Tech",
+      "key": "france24",
+      "cls": "src-france24",
+      "flag": "🇫🇷",
       "articleLang": "en"
     },
     {
@@ -1061,18 +1181,6 @@
       "articleLang": "en"
     },
     {
-      "id": "esnC7mkx89y7",
-      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "date": "2026-12-21T16:42:11+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
-      "articleLang": "en"
-    },
-    {
       "id": "Lz6Qocuncnwn",
       "title": "China vows measures against US laws to restrict AI chip exports",
       "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
@@ -1094,18 +1202,6 @@
       "key": "reuters",
       "cls": "src-reuters",
       "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "MkIEXe5OsS1b",
-      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
-      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "date": "2026-12-21T14:52:36+00:00",
-      "source": "TechCrunch",
-      "key": "techcrunch",
-      "cls": "src-techcrunch",
-      "flag": "🇺🇸",
       "articleLang": "en"
     },
     {
@@ -1169,6 +1265,18 @@
       "articleLang": "en"
     },
     {
+      "id": "OLXMTKLKYD2D",
+      "title": "OpenAI halts experiment after AI agents go rogue, host group wedding - France 24",
+      "summary": "OpenAI halts experiment after AI agents go rogue, host group wedding&nbsp;&nbsp;France 24",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeWlCQ00tOGN0MUp5VmxleE51NTBkQmRyOEpSV2NJdFE1djB4UzIwU0ZRTzl1cEFPT1NQQmhkZm84Y1RQMUJSM3V5ZFRKTDRlcGFHRUMyUkRCX3RkQnFNUXViNEpsOU1BZ1NDUTgtcW5HMmg3WjR5UklRUm16cUFkcWdYLVlsVGRKcTJUdXRybTlzcmNaN0VSLXlPYzlvU1o5QnhzTnhLVTdTVEN5Z2RFN2NtTnpCUQ?oc=5",
+      "date": "2026-12-21T11:07:08+00:00",
+      "source": "France24 Tech",
+      "key": "france24",
+      "cls": "src-france24",
+      "flag": "🇫🇷",
+      "articleLang": "en"
+    },
+    {
       "id": "DWS+eHLo4Aok",
       "title": "Why People Hate Data Centers This Time Around",
       "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
@@ -1178,6 +1286,18 @@
       "key": "wired",
       "cls": "src-wired",
       "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "aYUwLsl9zl1L",
+      "title": "OpenAI halts experiment as agents plan virtual group wedding - DW.com",
+      "summary": "OpenAI halts experiment as agents plan virtual group wedding&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd0pJekdVXzV2cWlRbUVpWklIZXVjbDBvM3puWDFoRUpJOGVQYWVIcGVDMjNFSjNqVzZoMzFRN3EtXzZJbkk0aWdfWDNIRHR5YWJKR1dPLUxHYlZ6S2VEWmUwRm1JWDNDaXhNRzkyWThsVk9pbGozajE1R0ZQMDFlWE11dEtsUdIBhgFBVV95cUxNMmE3ZlN1a1EyN091U2ZGTmttTmVXUHlydDJ4S2hQeWdyNUFRTzh1bTFHLWdXeEEzZVNxeWFvUHNaNVptWm1qSnJES2h6eEh1NDM5NVRhMS11SnVYQkNhRmZSbldVRm1rMjNLeDhaUGNBNHVXeXhUNzRaeVMtMHg1bDZTWmNtZw?oc=5",
+      "date": "2026-12-21T06:13:14+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
       "articleLang": "en"
     },
     {
@@ -1205,6 +1325,18 @@
       "articleLang": "en"
     },
     {
+      "id": "5PwaJ0QozTFS",
+      "title": "HUFS brings AI to its language education legacy - The Korea Herald",
+      "summary": "HUFS brings AI to its language education legacy&nbsp;&nbsp;The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGZTZrTmhqb3AzMlVXZGh1NmM1VHRkMnhQOERpdWxaSG41eV91bDRMNnR1QW1SR2JnSlFjQ0RFV2lUSGR5RUdWUXR1VXRORl8xRnYweFE1VQ?oc=5",
+      "date": "2026-12-21T02:18:15+00:00",
+      "source": "Korea Herald Tech",
+      "key": "koreaherald",
+      "cls": "src-koreaherald",
+      "flag": "🇰🇷",
+      "articleLang": "en"
+    },
+    {
       "id": "bmsJEX8KCTtH",
       "title": "Opinion | Letting AI run wild is sowing the seeds of humanity’s destruction - South China Morning Post",
       "summary": "Opinion | Letting AI run wild is sowing the seeds of humanity’s destruction&nbsp;&nbsp;South China Morning Post",
@@ -1226,6 +1358,18 @@
       "key": "scmp",
       "cls": "src-scmp",
       "flag": "🇨🇳",
+      "articleLang": "en"
+    },
+    {
+      "id": "xfUPVUzrgej6",
+      "title": "[Yoo Choon-sik] AI urgency doesn’t override fiscal rules - The Korea Herald",
+      "summary": "[Yoo Choon-sik] AI urgency doesn’t override fiscal rules&nbsp;&nbsp;The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hR3hDdVFjblFNeFpkdUZJMi1jTXRFU0NhZ1BjR2VwZmRYdXNLTnFaWkRDUVFsM0diRnFaOWZpLWFXREFkaGlyR3RJVXByZ21kZVNGb2trMA?oc=5",
+      "date": "2026-12-20T20:30:00+00:00",
+      "source": "Korea Herald Tech",
+      "key": "koreaherald",
+      "cls": "src-koreaherald",
+      "flag": "🇰🇷",
       "articleLang": "en"
     },
     {
@@ -1289,6 +1433,18 @@
       "articleLang": "en"
     },
     {
+      "id": "ArAMfF0LPnze",
+      "title": "US retailers pull sex-talking AI kids toys before Christmas shopping season - DW.com",
+      "summary": "US retailers pull sex-talking AI kids toys before Christmas shopping season&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTBFdTJmOFMtYXAtMi1vR3FBcFRiWFFSb2xoanRFTDFVa01lTThwMnBmRnRFeFlsVHhmUFBDOS1xTHJpRUdfNWZCQUpsekJvdWxlM1E3VmE5OTY5OENUUFlDZnZlaDJmVTdSRFNIdnQyYnJ3MzRRVXJpRElMNzRFcTVPYTU4U1NkRGtXd0FGbXPSAZABQVVfeXFMTjJ2czRNYUdIVEJZaklJSV9VYldJYW5adUJFMTJWX1BheGR2UEQ3WVNTc2NybWZGZ1ZHMmltY1VCU1ZDb2RRNktGSVNDTkJCMEkxY3FmcmNfSnQyY3JOMEdWaldmdUliUVFhS2hfR1dpcGZUaEE2aFVmVzEySlF3SklXMVk0X3dBejRkbTZ2MTF4?oc=5",
+      "date": "2026-12-19T16:45:28+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
+      "articleLang": "en"
+    },
+    {
       "id": "sJbA/KBN5xuc",
       "title": "Wang Yi calls for joint AI guard rails as China-led body holds first council - South China Morning Post",
       "summary": "Wang Yi calls for joint AI guard rails as China-led body holds first council&nbsp;&nbsp;South China Morning Post",
@@ -1325,15 +1481,15 @@
       "articleLang": "en"
     },
     {
-      "id": "KxiNH1DSHJ6L",
-      "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
-      "summary": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
-      "date": "2026-12-18T05:34:00+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
+      "id": "nmk/szyD7ytp",
+      "title": "Alibaba’s HappyWan model powers AI revenue as tech giant surpasses growth target - South China Morning Post",
+      "summary": "Alibaba’s HappyWan model powers AI revenue as tech giant surpasses growth target&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNFdibkh3UVE1V3c5WUJ5Mi1FeE1KX2FvV0tWVnZFT1Baa05LYkktaVlIejNQbHY5R2xrVGtoQmtmOFRKTHVuUWtsME9kOU9vX1owYWVjYTFBVjg1N1R3aElqU2w5RnZheUpZMEo2NFdMNlFsNE4yWGpYT2ExbTQ3VFN5SjdEbjFDZzJ3NE0tTm1sYkxoNlMwZzI0RUtyUDg0WVhlU0xHYVpCOFFhdHE1SG9lcVIzV2pMejRjVHlxV2xIak0xaUp5N2V2ek1lSFBa0gHQAUFVX3lxTFB4UUZVd3pfWGtrWmx1d0tjdUxwbnl1TERUUHRMWU1JaW1vMFpXa2FqM0hjUURVNzA1bkJySEprZ1RiQ3lSSEx3TkJmRUI0TUNuOXZTbTZTQkdSZ21Ncnk4dnlsbVY2X3hzNEtsTTVPeFVmTWZGT3JsSlE1Z1cySFV5alVtM005WEhxU2lueGMxTjRrZXZHTE5sRFo3RWZNSDE5ZDA0cm5zdXptaTcxX2FDOFk3dlV4cXJnOFdwbFM2Ylk3R0RMSEZiNTdUaldpWDc?oc=5",
+      "date": "2026-12-18T05:27:09+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
       "articleLang": "en"
     },
     {
