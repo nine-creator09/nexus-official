@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T22:29:54.369330+00:00",
-  "articleCount": 120,
+  "generated": "2026-12-25T04:43:58.422205+00:00",
+  "articleCount": 121,
   "sourceResults": {
     "verge": {
       "status": "ok",
@@ -8,7 +8,7 @@
     },
     "techcrunch": {
       "status": "ok",
-      "count": 19
+      "count": 20
     },
     "mit": {
       "status": "ok",
@@ -48,11 +48,11 @@
     },
     "koreaherald": {
       "status": "ok",
-      "count": 3
+      "count": 4
     },
     "scmp": {
       "status": "ok",
-      "count": 27
+      "count": 26
     },
     "reuters": {
       "status": "ok",
@@ -65,6 +65,42 @@
   },
   "articles": [
     {
+      "id": "kQg2M4Otb+wv",
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeksDonald Trump said on Thursday that he would approve a crackdown on Chinese access t",
+      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "date": "2026-12-25T00:33:24+00:00",
+      "source": "The Guardian AI",
+      "key": "guardian",
+      "cls": "src-guardian",
+      "flag": "🇬🇧",
+      "articleLang": "en"
+    },
+    {
+      "id": "f74cYec6hWm7",
+      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+      "date": "2026-12-25T00:10:01+00:00",
+      "source": "ITmedia AI+",
+      "key": "itmedia",
+      "cls": "src-itmedia",
+      "flag": "🇯🇵",
+      "articleLang": "ja"
+    },
+    {
+      "id": "DWdfo1drfnCF",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "date": "2026-12-24T22:32:42+00:00",
+      "source": "TechCrunch",
+      "key": "techcrunch",
+      "cls": "src-techcrunch",
+      "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
       "id": "rGkwD+V12wQ4",
       "title": "Claude APIの「課金トリック」　同じ単価なのに“請求4倍”のカラクリ：911th Lap",
       "summary": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。",
@@ -75,18 +111,6 @@
       "cls": "src-itmedia",
       "flag": "🇯🇵",
       "articleLang": "ja"
-    },
-    {
-      "id": "kQg2M4Otb+wv",
-      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-      "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeksDonald Trump said on Thursday that he would approve a crackdown on Chinese access t",
-      "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
-      "date": "2026-12-24T21:41:34+00:00",
-      "source": "The Guardian AI",
-      "key": "guardian",
-      "cls": "src-guardian",
-      "flag": "🇬🇧",
-      "articleLang": "en"
     },
     {
       "id": "PVNQ259ZT2F2",
@@ -221,6 +245,18 @@
       "articleLang": "en"
     },
     {
+      "id": "aoiBdEPtyUkK",
+      "title": "Singapore’s viral highlights: minister’s Dear You slip, haze row and AI risks - South China Morning Post",
+      "summary": "Singapore’s viral highlights: minister’s Dear You slip, haze row and AI risks&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaDBpeU1SN2ZNcVFpejZJbktFRVlPNERfbUQ0UVRRR25ST1o0Z2VDY2hjUWtBQlVpaWhoSHBQS3FZNkpmcjV0Z1dqbnRPajdna09rcEVkX0RzOVdZWmM5ZzYtal9VcXpKWmdUUTlUMFZGTXFMSkg1OFBvd1ItcEVmeXRfUkc1bDhpMkJTaVJmYjVZaW5TOU9XMWdNODB3clRpR0U4Ym02N0hPcWRkRGxTbkNTVDYyY0dMdm5xQ0xPczdHUnY0SXJDV2hIWVdzMUHSAc8BQVVfeXFMTUpUQTBOY1JtUDdPUmxhZzJFMjNmYl94Wlc0bHFNUXowMHBVenJjb3haWE42SWVEel9WQkNTdHgxS0t4NWYxRUFJY2M3bFJRVWVTcmt5blNzZjZKUC1oWkZBMnc1MldwLXRZLXplUkx5OGtrN19zTzlKdGhDZDdZQmlCUGZ6WUFUVHpNb2ZwdlRSaG5tbmF1STlwbHZLb3NtdEFuVTV5T0tTdmhVRHpMaEZESDg0TGx2V2dTQkJLeDRvWEViYllMUkIzXy1INEhJ?oc=5",
+      "date": "2026-12-24T10:00:08+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
+      "articleLang": "en"
+    },
+    {
       "id": "v2kGNDV3pJ/N",
       "title": "AI is giving people an extreme case of future shock",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi",
@@ -285,7 +321,7 @@
       "title": "US, China extend trade truce by six months amid AI chip tensions - DW.com",
       "summary": "US, China extend trade truce by six months amid AI chip tensions&nbsp;&nbsp;DW.com",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONm85THlHU3Q1cUtNY2RFRmw1Q3pnV0FicS1zcDdmWlY2aV84cnNmbDJUeVNRSTk2bUZHSE5seEJCeDc5UFB3NWUxelo4RU9YZ2JWR191NWh1ZkF1b3o3SjZXRlNPekJkVGJjRXpoelVVSi1wOUx2NnVveEFnM0ZmVmVVUC1SQ3FnS2lkN2hKZnItRnpaUk1YMkJUYXfSAZwBQVVfeXFMT1RiOURlMlB4cE1Vc0t2My1oOHRKXzJnbVM4dERsWnRTT0VRdmk4VXg3Rk92U0dKYVdaeWN0VnA1dmRJcnN2bC1Xd29jOVlKRE1qQXp3b3d0TkQ5dGZmeWR1b2l5WWQzQkdtZjVGblQ0MWZ1R1FjZ3NzUVJGUjlHQldabnFUMVF0XzgxLVhFUVNoaW42V1Q0dDRyQldy?oc=5",
-      "date": "2026-12-24T03:40:25+00:00",
+      "date": "2026-12-24T04:19:40+00:00",
       "source": "DW Tech",
       "key": "dw",
       "cls": "src-dw",
@@ -401,18 +437,6 @@
       "articleLang": "en"
     },
     {
-      "id": "Rx41RxsDEwUu",
-      "title": "Europe bets on factory know-how in AI robot race against US, China - Reuters",
-      "summary": "Europe bets on factory know-how in AI robot race against US, China&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
-      "date": "2026-12-23T17:16:50+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
       "id": "FQw0YqdrjvqO",
       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
       "summary": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictionsChina is reportedly considering new rare earth export restrictions, including",
@@ -434,6 +458,18 @@
       "key": "techcrunch",
       "cls": "src-techcrunch",
       "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "Rx41RxsDEwUu",
+      "title": "Europe bets on factory know-how in AI robot race against US, China - Reuters",
+      "summary": "Europe bets on factory know-how in AI robot race against US, China&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdUFtdDZUR1M1WTJlVGJNWnhWTGthenhpTE5Bc2EwazlxWHZJRW81VnNiaGJOZV9paU5vVnFXczA2TzBRQU9NaDkyTmN4U2g2ZHBVUy1qaFIzdFhfX3dkb2NZZEJtWGxFMlFPTWVHV1VKUjd4cVJna2pYMHdEc0YzYks4ak9BX21tUWk3UE5LWGNzbnJRTVo0enpMbmlxeHJqNFlNaU1vQnhDd2c?oc=5",
+      "date": "2026-12-23T16:41:29+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -533,6 +569,18 @@
       "articleLang": "en"
     },
     {
+      "id": "r/6fXoW5tthi",
+      "title": "2027 to see key AI copyright battles in US courts over fair use - South China Morning Post",
+      "summary": "2027 to see key AI copyright battles in US courts over fair use&nbsp;&nbsp;South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRUhjZTY3X0NhRjJEX0VXd0MzOV85eGdnR05QdHp1djEwbVotR3F4MmhzYlZENlR6UzJSMllaS3hsRHhkSGxDWUt5SGNKdEVDaUZBQjR5cEt1M1NHdC1TWGZZcFFwX3FKZkFtS3c3VFNqUXc4QlNyaVZFdGZmaEd2dUpydnJsdi0ySU8zNVNKcnEyT2NubFgyd1liU196eTg3QUhrdnpyT281VWtLaTVmWklPNGxsZWVrX2VIVzlNekVZbjlj0gHEAUFVX3lxTE1rTjl3V19aeDA0MkRWaTVnbzY4MkF3U2czeXRteFBqb240aC1yTXQ1bmNVYUpJVVlmRHVzQ1NPSVNabmtwN1B5YUh1aWpqc1kzZHRzVVBPMDNGY0YyWHplYjEtdFlQRGNGeDE0aFRMTTN2Zkd0TkNCMWY0ZEVuaGdfcmphYUdZaXRDY0plTWwyYmdqRndTSEhpZWZwOERISlJLa1ljckFMeElQTUFRZTFLVUxURjVhXzlWNEs5U1hMNXZPbVo?oc=5",
+      "date": "2026-12-23T11:57:51+00:00",
+      "source": "SCMP",
+      "key": "scmp",
+      "cls": "src-scmp",
+      "flag": "🇨🇳",
+      "articleLang": "en"
+    },
+    {
       "id": "GkfBSZXcwZ6z",
       "title": "Alibaba-backed AI Parkinson’s drug wins US FDA approval for clinical trials - South China Morning Post",
       "summary": "Alibaba-backed AI Parkinson’s drug wins US FDA approval for clinical trials&nbsp;&nbsp;South China Morning Post",
@@ -581,18 +629,6 @@
       "articleLang": "en"
     },
     {
-      "id": "DTrxIAb2/Nev",
-      "title": "EU pushes back against new US export controls on AI chips - DW.com",
-      "summary": "EU pushes back against new US export controls on AI chips&nbsp;&nbsp;DW.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWN3Yk82dlNUVzJUd09ENUhCZV9Tbk5udnI5ZXJsVWQ1OHlmSVRkNlpDYzZrREE2aTdsc3VKOVNsa1ktWnVaVzBfLUt1LWp4clM4S3N3TmhidzIxcndmam1SSFRuOG53Ym5iVk5DeWtfWDVqLVdoQ0RWaEprWkhNZ2poZkY1akNnXzRlU3JyMEtTdWs00gGUAUFVX3lxTFBzVzYzZTM0QXRRMzBaaFZUQzRhMHZYNFNGMi1OX3B3Rzl6WVJOR3BqV19GUjhhYVZjcUxweE5qUEI0amVEVVlQQW5ucTF6MzNYTW5EeFVoSHVuVVJISXBmSW5WYWV2V1ZCenlsbUktWFBjLW9QQVBfblo2SjV3d21CT0Q3X3Y2eVlScXdId0xXZEJJQmM?oc=5",
-      "date": "2026-12-23T10:28:57+00:00",
-      "source": "DW Tech",
-      "key": "dw",
-      "cls": "src-dw",
-      "flag": "🇩🇪",
-      "articleLang": "en"
-    },
-    {
       "id": "P2kv6nVvRrgk",
       "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
       "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some evaluationsAnthropic’s AI agents have lied, cheated and hidden evidence from their creators more than origi",
@@ -617,18 +653,6 @@
       "articleLang": "en"
     },
     {
-      "id": "kvRJHoHSXUtF",
-      "title": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
-      "summary": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
-      "date": "2026-12-23T09:22:23+00:00",
-      "source": "ITmedia AI+",
-      "key": "itmedia",
-      "cls": "src-itmedia",
-      "flag": "🇯🇵",
-      "articleLang": "ja"
-    },
-    {
       "id": "bnRWTN8G5o+a",
       "title": "Chinese court pushes back on AI-related lay-off as job anxieties mount - South China Morning Post",
       "summary": "Chinese court pushes back on AI-related lay-off as job anxieties mount&nbsp;&nbsp;South China Morning Post",
@@ -638,6 +662,30 @@
       "key": "scmp",
       "cls": "src-scmp",
       "flag": "🇨🇳",
+      "articleLang": "en"
+    },
+    {
+      "id": "erUqMBELOeMv",
+      "title": "Korean publishers in the dark as AI companies buy up books - The Korea Herald",
+      "summary": "Korean publishers in the dark as AI companies buy up books&nbsp;&nbsp;The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE44ZHF5d0JZRFJTNnc4cnhSUElIdkozY0ZPVTR1dDRmVVRNcmZfRnA2WWt3Nkp4R1NYQ1FNVXVodGFYaEtXY2dUUERla3E2ZURZR3pXUkE1MA?oc=5",
+      "date": "2026-12-23T06:14:59+00:00",
+      "source": "Korea Herald Tech",
+      "key": "koreaherald",
+      "cls": "src-koreaherald",
+      "flag": "🇰🇷",
+      "articleLang": "en"
+    },
+    {
+      "id": "qgFHwds6uOqK",
+      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+      "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters&nbsp;&nbsp;Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+      "date": "2026-12-23T04:34:53+00:00",
+      "source": "Reuters",
+      "key": "reuters",
+      "cls": "src-reuters",
+      "flag": "🌐",
       "articleLang": "en"
     },
     {
@@ -698,6 +746,18 @@
       "key": "techcrunch",
       "cls": "src-techcrunch",
       "flag": "🇺🇸",
+      "articleLang": "en"
+    },
+    {
+      "id": "DTrxIAb2/Nev",
+      "title": "EU pushes back against new US export controls on AI chips - DW.com",
+      "summary": "EU pushes back against new US export controls on AI chips&nbsp;&nbsp;DW.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWN3Yk82dlNUVzJUd09ENUhCZV9Tbk5udnI5ZXJsVWQ1OHlmSVRkNlpDYzZrREE2aTdsc3VKOVNsa1ktWnVaVzBfLUt1LWp4clM4S3N3TmhidzIxcndmam1SSFRuOG53Ym5iVk5DeWtfWDVqLVdoQ0RWaEprWkhNZ2poZkY1akNnXzRlU3JyMEtTdWs00gGUAUFVX3lxTFBzVzYzZTM0QXRRMzBaaFZUQzRhMHZYNFNGMi1OX3B3Rzl6WVJOR3BqV19GUjhhYVZjcUxweE5qUEI0amVEVVlQQW5ucTF6MzNYTW5EeFVoSHVuVVJISXBmSW5WYWV2V1ZCenlsbUktWFBjLW9QQVBfblo2SjV3d21CT0Q3X3Y2eVlScXdId0xXZEJJQmM?oc=5",
+      "date": "2026-12-22T19:38:28+00:00",
+      "source": "DW Tech",
+      "key": "dw",
+      "cls": "src-dw",
+      "flag": "🇩🇪",
       "articleLang": "en"
     },
     {
@@ -910,18 +970,6 @@
       "summary": "COMMENTARY: Why AI models threaten to make sheep of us all&nbsp;&nbsp;Reuters",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR1piWDJDQWZoaDUzU2VNYVFuTkZqXzV4a2tZUmVvMDBWVWpZQU5wNnNGeVpKTlM3X3Q4cEtxUWpmcWRkV0lXLTRUdUlFUF95MFpOU2NlTTRCMXgwZWxpcnROczd3RXNLdVRkeEhkQ1I0UzFMOVI0dlNRdFd2c183ZFdic0tLUTNhWElTdHdfRGpac2plMjdXam5oanhDODM2N1l1eFFJLVFxYVlQWTI5R0owNWM3eVRTcVB5eGNFUFBDRzg?oc=5",
       "date": "2026-12-22T07:00:00+00:00",
-      "source": "Reuters",
-      "key": "reuters",
-      "cls": "src-reuters",
-      "flag": "🌐",
-      "articleLang": "en"
-    },
-    {
-      "id": "qgFHwds6uOqK",
-      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
-      "summary": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters&nbsp;&nbsp;Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-      "date": "2026-12-22T06:32:00+00:00",
       "source": "Reuters",
       "key": "reuters",
       "cls": "src-reuters",
@@ -1352,7 +1400,7 @@
       "id": "nuC0W+bhV/dn",
       "title": "As financial sector maps out 2027 risks, AI hacking dominates concerns - South China Morning Post",
       "summary": "As financial sector maps out 2027 risks, AI hacking dominates concerns&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTU81LU45UEl2S0VCU3R2TkxRLXNuM1laTVhZbXZOVzBMQ2pxVW80dlRXMTd2R1hmTjU0M1d5UUJFdWtOckthNE55dzZmaElqTFdVM0tMaVpfNzBubGRyX2Q3cG9temFaZXVLdk9uSTNLYkIzYlM2OE9QZHFkcklnY3Y3RDY0bUJ3SERoX0ZieHlYdmJ3NGFSem5IUEg4MlBjcV9TUzJQWmc4bDZ2NmdtNFl0TWdIeW91STA3U2JrMUlXaE5FcEhz0gHHAUFVX3lxTFBqbXM0cVNRcXl1bmNxbDBGeXFiUFhjUGJyaURfSzFHSzRVMHVYaEdfYnhhSk9ncDZrdFRMc3pJSl85dmd1SVY0TjYwcjFqVHVCdTNrTUVTRUpaTDlCMGZkWWxkUXY5LU1GbUtUalpxWVh0ZkF0OVNCdjc5WGJfaGdDeUdUdkItS0E5OERGdWFkUkdrUHp2a0RDMG5icWxwd0U4NkRwOENlRzJ3YndoazN6aS14eVBTa1h1M3lkVmI3TW9ZQ0VqNWM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTU81LU45UEl2S0VCU3R2TkxRLXNuM1laTVhZbXZOVzBMQ2pxVW80dlRXMTd2R1hmTjU0M1d5UUJFdWtOckthNE55dzZmaElqTFdVM0tMaVpfNzBubGRyX2Q3cG9temFaZXVLdk9uSTNLYkIzYlM2OE9QZHFkcklnY3Y3RDY0bUJ3SERoX0ZieHlYdmJ3NGFSem5IUEg4MlBjcV9TUzJQWmc4bDZ2NmdtNFl0TWdIeW91STA3U2JrMUlXaE5FcEhz?oc=5",
       "date": "2026-12-20T23:00:12+00:00",
       "source": "SCMP",
       "key": "scmp",
@@ -1378,18 +1426,6 @@
       "summary": "World badminton champion Shi Yuqi outlasts robot in real-world AI showdown&nbsp;&nbsp;South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1dmN3Z0Sjd5QXZicFdLeEtlaVJQOE1JbzhrdlE1Nmx6TlpDakMydFViQ1RnUUZvQTRqbWJuMkZiTVV0aHc4NmhzMUNMR29Zcmwyb013dGRoNHcwMm9NakRvQ2F5U21rcmY3YVZIMmhCMFljNElNX09NaVBMUUItMFplVFk2YjgtNmtsTjY1R1F2NnR6TDZXX2VuSFB0aE5TWjRCTEh3UUV3V2o0TFpnQzRxWjVYYXRlRFkydnpDdnlVam03VFJKZUFR0gHKAUFVX3lxTFBLTG5adWJCVnkxLWstTlItSlNSazRsYTBhSzNVZmxQWkNsTTh0RTAybUR3RjdpUGV2Q280MkJ1aGRCNi11a3ZESzIzY1NCd3YtX0dKNERCMWZicXp0dlhERnVXdmdVT1ZYUlM1VGR6ZHJXbHJwVjl6WWFvbHRHSEtDclJ5TXZyZ1d6eWpCaERZZmJZaE5ha1k4dGVEeWZ3X0ZkLVM5RDFldC1wcHpxLVczLXBIcWRqcEQwaGFCSWlhRFdMMEVOQ3NsWVE?oc=5",
       "date": "2026-12-20T11:00:14+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
-      "id": "Vk3ERwn3BXbq",
-      "title": "Hong Kong businesses warned of AI automation risks as 7.5m records compromised - South China Morning Post",
-      "summary": "Hong Kong businesses warned of AI automation risks as 7.5m records compromised&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT2tva1lLUGxHaWpBUWZOcTNsR0U0MnQ3LW5yOEJrV2NVTXhQdnV5TklLRnE3VGo4VEdGTlVQYnRndWVrU0V5MllEM0FHTFc5SWFFRnZ5YjM1Q0hfMHBQV1NCN2lGNlVyaW13bnpVazgtUlBQU1gzYmthT21Idm8yUVdaVjVQeXpSams5cGp5TEszZVJnVW5rSFBfVERVSjZzVW5jdWVER1VXQkNXdnlyT2JCZ003TERjdGlrVzc0QkNUekhmaWtEaTZtTlRZQdIBzgFBVV95cUxONXF4R0ZuVkgyQVVIcWtsd2p3Qlh5M1NPcWQ0bThLd0s3ZVgxTXh3UEF4UUxaUklqbHV0ZHFpRHdYUjBXdnNXWGNlc3VaOExRX1Y1bXpybC16bTVudE9reklueGljajgtN2VaaXJ3MDZIYjRpdGczd2hYRFpzVG4yaC1BbWZNY0ZPbG1GOUhfOTlwcjVJTkd0UGhTRTQwaGt3emlvUTlUcWd6NktoeXkyd2VhNGQzR1BSTEV6eUpHcHdQRXRNOG01azZPaG04dw?oc=5",
-      "date": "2026-12-20T06:00:39+00:00",
       "source": "SCMP",
       "key": "scmp",
       "cls": "src-scmp",
@@ -1445,18 +1481,6 @@
       "articleLang": "en"
     },
     {
-      "id": "sJbA/KBN5xuc",
-      "title": "Wang Yi calls for joint AI guard rails as China-led body holds first council - South China Morning Post",
-      "summary": "Wang Yi calls for joint AI guard rails as China-led body holds first council&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM1gwaHNqbnJIVk5VeHZLOFZFbkkyUkR3eHdGMW1yUldETGRjUzg3ZGRrVWhjdHVLMHNpa294T3R5OG1HQUplLXh2S3QwSU1iNVotUl9Uc2IyY1dxVUJzX3ZyZnhQWDVyYnVBV2V0aGgxSVNWSXdjelAtWGpHUGJxUm1SQm5nSUdWRFVLTWxVZ21KV2N4bzdxRmpid05LVEVQV1BmZU9QZmtkTFE5N0xQVW1ZYkgyTDNteVA3ZE5XbmltdTByYVdDV3lwSVlXZVhk0gHQAUFVX3lxTE0yaWFxQVREZHVVTnNBWFhPN3E4MkFsVWMtTXJ2U0FFdkFabmpJeXJVZXo5UHNHbkg3eW53WTBxdTdDLU5ENEFFRzkzdE5rYm1hWWhxVlZyQ3FVWXNQNDdUQ0JPQmZMMTlyWmpDVjBiQXNkODFPZ1p1dFNEM1ZKMVQ4S0dIZ0tFMEZ0b3JiRTRCZFBhRkRpYVIwOEhDLWhkbHBUaXMyb0pXclZQT1d3ZV9Dd1dld3BvTDE3ZDN6OUhnTnRwSUNGR0N6VmRQdVFuZVA?oc=5",
-      "date": "2026-12-19T13:49:50+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
       "id": "iVKrKfJEVaFk",
       "title": "FAA officials push for AI to take some air traffic control duties, NYT reports - Reuters",
       "summary": "FAA officials push for AI to take some air traffic control duties, NYT reports&nbsp;&nbsp;Reuters",
@@ -1486,18 +1510,6 @@
       "summary": "Alibaba’s HappyWan model powers AI revenue as tech giant surpasses growth target&nbsp;&nbsp;South China Morning Post",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNFdibkh3UVE1V3c5WUJ5Mi1FeE1KX2FvV0tWVnZFT1Baa05LYkktaVlIejNQbHY5R2xrVGtoQmtmOFRKTHVuUWtsME9kOU9vX1owYWVjYTFBVjg1N1R3aElqU2w5RnZheUpZMEo2NFdMNlFsNE4yWGpYT2ExbTQ3VFN5SjdEbjFDZzJ3NE0tTm1sYkxoNlMwZzI0RUtyUDg0WVhlU0xHYVpCOFFhdHE1SG9lcVIzV2pMejRjVHlxV2xIak0xaUp5N2V2ek1lSFBa0gHQAUFVX3lxTFB4UUZVd3pfWGtrWmx1d0tjdUxwbnl1TERUUHRMWU1JaW1vMFpXa2FqM0hjUURVNzA1bkJySEprZ1RiQ3lSSEx3TkJmRUI0TUNuOXZTbTZTQkdSZ21Ncnk4dnlsbVY2X3hzNEtsTTVPeFVmTWZGT3JsSlE1Z1cySFV5alVtM005WEhxU2lueGMxTjRrZXZHTE5sRFo3RWZNSDE5ZDA0cm5zdXptaTcxX2FDOFk3dlV4cXJnOFdwbFM2Ylk3R0RMSEZiNTdUaldpWDc?oc=5",
       "date": "2026-12-18T05:27:09+00:00",
-      "source": "SCMP",
-      "key": "scmp",
-      "cls": "src-scmp",
-      "flag": "🇨🇳",
-      "articleLang": "en"
-    },
-    {
-      "id": "svj9JCbYagsM",
-      "title": "Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027 - South China Morning Post",
-      "summary": "Opinion | Wars, debt, inflation, the AI bubble. It could all come to a head in 2027&nbsp;&nbsp;South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2JaMnQzakJkRWR2ZXFwbjFsenI0dmRLS2dSaVJFdzdFTVdtQmxVTGZhT0dQMVZIQzFZSUxrUS05X2hDNkYwMXdmZGtLekFRaFM2N0ptODh5YUI5VnJDd3Q4ekd3c2FJTm5EbjhtUmI3aXFqUVhCMjlfeW9neVVUeDRsODFzSUdwdTRiLWRsRHRLZ2xhLU9LUktNZjdJT1FmcEx0NUtVaWFNcS03RVcydk9HeWcweDTSAbcBQVVfeXFMTWFsTkRuLWFLVEFWQlNQSnZLZVYzZFFiZHV6bG0weVdVTEZpTnFtbHhFNWhwYUY2QzRuYXdUV1pjUnVra3ZtaTZMS19CbW1iYk1SNExWMHpSU3lJTE5OOEJjQUlCa3UxamZsZ3lTNG85T0Z2VG03VjQ4c1pZZ01QNkZRRVRsN1hMQkIwTktUdlVBTzJxRFpjQ2VZbnJFZXZfSmhOWGs4WGhYU19VN2xEWU1ZdmZkbkZR?oc=5",
-      "date": "2026-12-18T01:30:08+00:00",
       "source": "SCMP",
       "key": "scmp",
       "cls": "src-scmp",
